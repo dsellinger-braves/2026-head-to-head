@@ -32,16 +32,16 @@
             "espn_player_id": 4619649,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "games_post_trade": 87,
+              "PA": 70.0,
+              "AB": 60.0,
+              "H": 14.0,
+              "R": 7.0,
+              "HR": 3.0,
+              "RBI": 7.0,
+              "SB": 2.0,
+              "BB": 10.0,
+              "OBP": 0.343,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -68,8 +68,8 @@
             "original_pick": "",
             "espn_player_id": 30442,
             "stats": {
-              "is_pitcher": false,
-              "games_post_trade": 0,
+              "is_pitcher": true,
+              "games_post_trade": 16,
               "PA": 0.0,
               "AB": 0.0,
               "H": 0.0,
@@ -79,11 +79,11 @@
               "SB": 0.0,
               "BB": 0.0,
               "OBP": 0.0,
-              "IP": 0.0,
-              "ER": 0.0,
-              "K": 0.0,
+              "IP": 5.0,
+              "ER": 2.0,
+              "K": 8.0,
               "QS": 0.0,
-              "SV": 0.0,
+              "SV": 4.0,
               "HD": 0.0
             }
           }
@@ -109,8 +109,8 @@
             "original_pick": "",
             "espn_player_id": 30442,
             "stats": {
-              "is_pitcher": false,
-              "games_post_trade": 0,
+              "is_pitcher": true,
+              "games_post_trade": 16,
               "PA": 0.0,
               "AB": 0.0,
               "H": 0.0,
@@ -120,11 +120,11 @@
               "SB": 0.0,
               "BB": 0.0,
               "OBP": 0.0,
-              "IP": 0.0,
-              "ER": 0.0,
-              "K": 0.0,
+              "IP": 5.0,
+              "ER": 2.0,
+              "K": 8.0,
               "QS": 0.0,
-              "SV": 0.0,
+              "SV": 4.0,
               "HD": 0.0
             }
           }
@@ -147,16 +147,16 @@
             "espn_player_id": 4619649,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "games_post_trade": 87,
+              "PA": 70.0,
+              "AB": 60.0,
+              "H": 14.0,
+              "R": 7.0,
+              "HR": 3.0,
+              "RBI": 7.0,
+              "SB": 2.0,
+              "BB": 10.0,
+              "OBP": 0.343,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -186,16 +186,16 @@
         "espn_player_id": 4619649,
         "stats": {
           "is_pitcher": false,
-          "games_post_trade": 0,
-          "PA": 0.0,
-          "AB": 0.0,
-          "H": 0.0,
-          "R": 0.0,
-          "HR": 0.0,
-          "RBI": 0.0,
-          "SB": 0.0,
-          "BB": 0.0,
-          "OBP": 0.0,
+          "games_post_trade": 87,
+          "PA": 70.0,
+          "AB": 60.0,
+          "H": 14.0,
+          "R": 7.0,
+          "HR": 3.0,
+          "RBI": 7.0,
+          "SB": 2.0,
+          "BB": 10.0,
+          "OBP": 0.343,
           "IP": 0.0,
           "ER": 0.0,
           "K": 0.0,
@@ -220,8 +220,8 @@
         "original_pick": "",
         "espn_player_id": 30442,
         "stats": {
-          "is_pitcher": false,
-          "games_post_trade": 0,
+          "is_pitcher": true,
+          "games_post_trade": 16,
           "PA": 0.0,
           "AB": 0.0,
           "H": 0.0,
@@ -231,11 +231,11 @@
           "SB": 0.0,
           "BB": 0.0,
           "OBP": 0.0,
-          "IP": 0.0,
-          "ER": 0.0,
-          "K": 0.0,
+          "IP": 5.0,
+          "ER": 2.0,
+          "K": 8.0,
           "QS": 0.0,
-          "SV": 0.0,
+          "SV": 4.0,
           "HD": 0.0
         }
       }
@@ -273,8 +273,8 @@
             "original_pick": "",
             "espn_player_id": 5182933,
             "stats": {
-              "is_pitcher": false,
-              "games_post_trade": 0,
+              "is_pitcher": true,
+              "games_post_trade": 85,
               "PA": 0.0,
               "AB": 0.0,
               "H": 0.0,
@@ -284,9 +284,9 @@
               "SB": 0.0,
               "BB": 0.0,
               "OBP": 0.0,
-              "IP": 0.0,
-              "ER": 0.0,
-              "K": 0.0,
+              "IP": 18.3,
+              "ER": 12.0,
+              "K": 12.0,
               "QS": 0.0,
               "SV": 0.0,
               "HD": 0.0
@@ -309,16 +309,16 @@
             "espn_player_id": 5148964,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "games_post_trade": 105,
+              "PA": 140.0,
+              "AB": 126.0,
+              "H": 35.0,
+              "R": 20.0,
+              "HR": 2.0,
+              "RBI": 16.0,
+              "SB": 5.0,
+              "BB": 14.0,
+              "OBP": 0.35,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -346,16 +346,16 @@
             "espn_player_id": 4987382,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
+              "games_post_trade": 39,
+              "PA": 75.0,
+              "AB": 73.0,
+              "H": 19.0,
+              "R": 4.0,
               "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "RBI": 7.0,
+              "SB": 1.0,
+              "BB": 2.0,
+              "OBP": 0.28,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -380,8 +380,8 @@
             "original_pick": "",
             "espn_player_id": 32082,
             "stats": {
-              "is_pitcher": false,
-              "games_post_trade": 0,
+              "is_pitcher": true,
+              "games_post_trade": 39,
               "PA": 0.0,
               "AB": 0.0,
               "H": 0.0,
@@ -391,10 +391,10 @@
               "SB": 0.0,
               "BB": 0.0,
               "OBP": 0.0,
-              "IP": 0.0,
-              "ER": 0.0,
-              "K": 0.0,
-              "QS": 0.0,
+              "IP": 36.3,
+              "ER": 12.0,
+              "K": 32.0,
+              "QS": 4.0,
               "SV": 0.0,
               "HD": 0.0
             }
@@ -422,16 +422,16 @@
             "espn_player_id": 4987382,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
+              "games_post_trade": 39,
+              "PA": 75.0,
+              "AB": 73.0,
+              "H": 19.0,
+              "R": 4.0,
               "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "RBI": 7.0,
+              "SB": 1.0,
+              "BB": 2.0,
+              "OBP": 0.28,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -456,8 +456,8 @@
             "original_pick": "",
             "espn_player_id": 32082,
             "stats": {
-              "is_pitcher": false,
-              "games_post_trade": 0,
+              "is_pitcher": true,
+              "games_post_trade": 39,
               "PA": 0.0,
               "AB": 0.0,
               "H": 0.0,
@@ -467,10 +467,10 @@
               "SB": 0.0,
               "BB": 0.0,
               "OBP": 0.0,
-              "IP": 0.0,
-              "ER": 0.0,
-              "K": 0.0,
-              "QS": 0.0,
+              "IP": 36.3,
+              "ER": 12.0,
+              "K": 32.0,
+              "QS": 4.0,
               "SV": 0.0,
               "HD": 0.0
             }
@@ -493,8 +493,8 @@
             "original_pick": "",
             "espn_player_id": 5182933,
             "stats": {
-              "is_pitcher": false,
-              "games_post_trade": 0,
+              "is_pitcher": true,
+              "games_post_trade": 85,
               "PA": 0.0,
               "AB": 0.0,
               "H": 0.0,
@@ -504,9 +504,9 @@
               "SB": 0.0,
               "BB": 0.0,
               "OBP": 0.0,
-              "IP": 0.0,
-              "ER": 0.0,
-              "K": 0.0,
+              "IP": 18.3,
+              "ER": 12.0,
+              "K": 12.0,
               "QS": 0.0,
               "SV": 0.0,
               "HD": 0.0
@@ -529,16 +529,16 @@
             "espn_player_id": 5148964,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "games_post_trade": 105,
+              "PA": 140.0,
+              "AB": 126.0,
+              "H": 35.0,
+              "R": 20.0,
+              "HR": 2.0,
+              "RBI": 16.0,
+              "SB": 5.0,
+              "BB": 14.0,
+              "OBP": 0.35,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -568,16 +568,16 @@
         "espn_player_id": 4987382,
         "stats": {
           "is_pitcher": false,
-          "games_post_trade": 0,
-          "PA": 0.0,
-          "AB": 0.0,
-          "H": 0.0,
-          "R": 0.0,
+          "games_post_trade": 39,
+          "PA": 75.0,
+          "AB": 73.0,
+          "H": 19.0,
+          "R": 4.0,
           "HR": 0.0,
-          "RBI": 0.0,
-          "SB": 0.0,
-          "BB": 0.0,
-          "OBP": 0.0,
+          "RBI": 7.0,
+          "SB": 1.0,
+          "BB": 2.0,
+          "OBP": 0.28,
           "IP": 0.0,
           "ER": 0.0,
           "K": 0.0,
@@ -602,8 +602,8 @@
         "original_pick": "",
         "espn_player_id": 32082,
         "stats": {
-          "is_pitcher": false,
-          "games_post_trade": 0,
+          "is_pitcher": true,
+          "games_post_trade": 39,
           "PA": 0.0,
           "AB": 0.0,
           "H": 0.0,
@@ -613,10 +613,10 @@
           "SB": 0.0,
           "BB": 0.0,
           "OBP": 0.0,
-          "IP": 0.0,
-          "ER": 0.0,
-          "K": 0.0,
-          "QS": 0.0,
+          "IP": 36.3,
+          "ER": 12.0,
+          "K": 32.0,
+          "QS": 4.0,
           "SV": 0.0,
           "HD": 0.0
         }
@@ -637,8 +637,8 @@
         "original_pick": "",
         "espn_player_id": 5182933,
         "stats": {
-          "is_pitcher": false,
-          "games_post_trade": 0,
+          "is_pitcher": true,
+          "games_post_trade": 85,
           "PA": 0.0,
           "AB": 0.0,
           "H": 0.0,
@@ -648,9 +648,9 @@
           "SB": 0.0,
           "BB": 0.0,
           "OBP": 0.0,
-          "IP": 0.0,
-          "ER": 0.0,
-          "K": 0.0,
+          "IP": 18.3,
+          "ER": 12.0,
+          "K": 12.0,
           "QS": 0.0,
           "SV": 0.0,
           "HD": 0.0
@@ -673,16 +673,16 @@
         "espn_player_id": 5148964,
         "stats": {
           "is_pitcher": false,
-          "games_post_trade": 0,
-          "PA": 0.0,
-          "AB": 0.0,
-          "H": 0.0,
-          "R": 0.0,
-          "HR": 0.0,
-          "RBI": 0.0,
-          "SB": 0.0,
-          "BB": 0.0,
-          "OBP": 0.0,
+          "games_post_trade": 105,
+          "PA": 140.0,
+          "AB": 126.0,
+          "H": 35.0,
+          "R": 20.0,
+          "HR": 2.0,
+          "RBI": 16.0,
+          "SB": 5.0,
+          "BB": 14.0,
+          "OBP": 0.35,
           "IP": 0.0,
           "ER": 0.0,
           "K": 0.0,
@@ -723,8 +723,8 @@
             "original_pick": "",
             "espn_player_id": 32760,
             "stats": {
-              "is_pitcher": false,
-              "games_post_trade": 0,
+              "is_pitcher": true,
+              "games_post_trade": 117,
               "PA": 0.0,
               "AB": 0.0,
               "H": 0.0,
@@ -734,11 +734,11 @@
               "SB": 0.0,
               "BB": 0.0,
               "OBP": 0.0,
-              "IP": 0.0,
-              "ER": 0.0,
-              "K": 0.0,
+              "IP": 21.7,
+              "ER": 2.0,
+              "K": 21.0,
               "QS": 0.0,
-              "SV": 0.0,
+              "SV": 11.0,
               "HD": 0.0
             }
           },
@@ -886,8 +886,8 @@
             "original_pick": "",
             "espn_player_id": 32760,
             "stats": {
-              "is_pitcher": false,
-              "games_post_trade": 0,
+              "is_pitcher": true,
+              "games_post_trade": 117,
               "PA": 0.0,
               "AB": 0.0,
               "H": 0.0,
@@ -897,11 +897,11 @@
               "SB": 0.0,
               "BB": 0.0,
               "OBP": 0.0,
-              "IP": 0.0,
-              "ER": 0.0,
-              "K": 0.0,
+              "IP": 21.7,
+              "ER": 2.0,
+              "K": 21.0,
               "QS": 0.0,
-              "SV": 0.0,
+              "SV": 11.0,
               "HD": 0.0
             }
           },
@@ -941,8 +941,8 @@
         "original_pick": "",
         "espn_player_id": 32760,
         "stats": {
-          "is_pitcher": false,
-          "games_post_trade": 0,
+          "is_pitcher": true,
+          "games_post_trade": 117,
           "PA": 0.0,
           "AB": 0.0,
           "H": 0.0,
@@ -952,11 +952,11 @@
           "SB": 0.0,
           "BB": 0.0,
           "OBP": 0.0,
-          "IP": 0.0,
-          "ER": 0.0,
-          "K": 0.0,
+          "IP": 21.7,
+          "ER": 2.0,
+          "K": 21.0,
           "QS": 0.0,
-          "SV": 0.0,
+          "SV": 11.0,
           "HD": 0.0
         }
       },
@@ -1060,16 +1060,16 @@
             "espn_player_id": 41205,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
+              "games_post_trade": 52,
+              "PA": 129.0,
+              "AB": 120.0,
+              "H": 26.0,
+              "R": 11.0,
+              "HR": 5.0,
+              "RBI": 14.0,
               "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "BB": 9.0,
+              "OBP": 0.271,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -1113,16 +1113,16 @@
             "espn_player_id": 42453,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "games_post_trade": 132,
+              "PA": 278.0,
+              "AB": 233.0,
+              "H": 61.0,
+              "R": 40.0,
+              "HR": 12.0,
+              "RBI": 34.0,
+              "SB": 11.0,
+              "BB": 45.0,
+              "OBP": 0.381,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -1170,16 +1170,16 @@
             "espn_player_id": 42453,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "games_post_trade": 132,
+              "PA": 278.0,
+              "AB": 233.0,
+              "H": 61.0,
+              "R": 40.0,
+              "HR": 12.0,
+              "RBI": 34.0,
+              "SB": 11.0,
+              "BB": 45.0,
+              "OBP": 0.381,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -1223,16 +1223,16 @@
             "espn_player_id": 41205,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
+              "games_post_trade": 52,
+              "PA": 129.0,
+              "AB": 120.0,
+              "H": 26.0,
+              "R": 11.0,
+              "HR": 5.0,
+              "RBI": 14.0,
               "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "BB": 9.0,
+              "OBP": 0.271,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -1278,16 +1278,16 @@
         "espn_player_id": 41205,
         "stats": {
           "is_pitcher": false,
-          "games_post_trade": 0,
-          "PA": 0.0,
-          "AB": 0.0,
-          "H": 0.0,
-          "R": 0.0,
-          "HR": 0.0,
-          "RBI": 0.0,
+          "games_post_trade": 52,
+          "PA": 129.0,
+          "AB": 120.0,
+          "H": 26.0,
+          "R": 11.0,
+          "HR": 5.0,
+          "RBI": 14.0,
           "SB": 0.0,
-          "BB": 0.0,
-          "OBP": 0.0,
+          "BB": 9.0,
+          "OBP": 0.271,
           "IP": 0.0,
           "ER": 0.0,
           "K": 0.0,
@@ -1329,16 +1329,16 @@
         "espn_player_id": 42453,
         "stats": {
           "is_pitcher": false,
-          "games_post_trade": 0,
-          "PA": 0.0,
-          "AB": 0.0,
-          "H": 0.0,
-          "R": 0.0,
-          "HR": 0.0,
-          "RBI": 0.0,
-          "SB": 0.0,
-          "BB": 0.0,
-          "OBP": 0.0,
+          "games_post_trade": 132,
+          "PA": 278.0,
+          "AB": 233.0,
+          "H": 61.0,
+          "R": 40.0,
+          "HR": 12.0,
+          "RBI": 34.0,
+          "SB": 11.0,
+          "BB": 45.0,
+          "OBP": 0.381,
           "IP": 0.0,
           "ER": 0.0,
           "K": 0.0,
@@ -1396,16 +1396,16 @@
             "espn_player_id": 4719511,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "games_post_trade": 133,
+              "PA": 240.0,
+              "AB": 221.0,
+              "H": 52.0,
+              "R": 28.0,
+              "HR": 7.0,
+              "RBI": 25.0,
+              "SB": 6.0,
+              "BB": 19.0,
+              "OBP": 0.296,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -1430,8 +1430,8 @@
             "original_pick": "",
             "espn_player_id": 4918156,
             "stats": {
-              "is_pitcher": false,
-              "games_post_trade": 0,
+              "is_pitcher": true,
+              "games_post_trade": 133,
               "PA": 0.0,
               "AB": 0.0,
               "H": 0.0,
@@ -1441,10 +1441,10 @@
               "SB": 0.0,
               "BB": 0.0,
               "OBP": 0.0,
-              "IP": 0.0,
-              "ER": 0.0,
-              "K": 0.0,
-              "QS": 0.0,
+              "IP": 61.7,
+              "ER": 24.0,
+              "K": 75.0,
+              "QS": 5.0,
               "SV": 0.0,
               "HD": 0.0
             }
@@ -1483,8 +1483,8 @@
             "original_pick": "",
             "espn_player_id": 35241,
             "stats": {
-              "is_pitcher": false,
-              "games_post_trade": 0,
+              "is_pitcher": true,
+              "games_post_trade": 133,
               "PA": 0.0,
               "AB": 0.0,
               "H": 0.0,
@@ -1494,11 +1494,11 @@
               "SB": 0.0,
               "BB": 0.0,
               "OBP": 0.0,
-              "IP": 0.0,
-              "ER": 0.0,
-              "K": 0.0,
-              "QS": 0.0,
-              "SV": 0.0,
+              "IP": 77.3,
+              "ER": 33.0,
+              "K": 46.0,
+              "QS": 6.0,
+              "SV": 3.0,
               "HD": 0.0
             }
           },
@@ -1518,8 +1518,8 @@
             "original_pick": "",
             "espn_player_id": 39667,
             "stats": {
-              "is_pitcher": false,
-              "games_post_trade": 0,
+              "is_pitcher": true,
+              "games_post_trade": 133,
               "PA": 0.0,
               "AB": 0.0,
               "H": 0.0,
@@ -1529,10 +1529,10 @@
               "SB": 0.0,
               "BB": 0.0,
               "OBP": 0.0,
-              "IP": 0.0,
-              "ER": 0.0,
-              "K": 0.0,
-              "QS": 0.0,
+              "IP": 64.3,
+              "ER": 13.0,
+              "K": 78.0,
+              "QS": 7.0,
               "SV": 0.0,
               "HD": 0.0
             }
@@ -1575,8 +1575,8 @@
             "original_pick": "",
             "espn_player_id": 35241,
             "stats": {
-              "is_pitcher": false,
-              "games_post_trade": 0,
+              "is_pitcher": true,
+              "games_post_trade": 133,
               "PA": 0.0,
               "AB": 0.0,
               "H": 0.0,
@@ -1586,11 +1586,11 @@
               "SB": 0.0,
               "BB": 0.0,
               "OBP": 0.0,
-              "IP": 0.0,
-              "ER": 0.0,
-              "K": 0.0,
-              "QS": 0.0,
-              "SV": 0.0,
+              "IP": 77.3,
+              "ER": 33.0,
+              "K": 46.0,
+              "QS": 6.0,
+              "SV": 3.0,
               "HD": 0.0
             }
           },
@@ -1610,8 +1610,8 @@
             "original_pick": "",
             "espn_player_id": 39667,
             "stats": {
-              "is_pitcher": false,
-              "games_post_trade": 0,
+              "is_pitcher": true,
+              "games_post_trade": 133,
               "PA": 0.0,
               "AB": 0.0,
               "H": 0.0,
@@ -1621,10 +1621,10 @@
               "SB": 0.0,
               "BB": 0.0,
               "OBP": 0.0,
-              "IP": 0.0,
-              "ER": 0.0,
-              "K": 0.0,
-              "QS": 0.0,
+              "IP": 64.3,
+              "ER": 13.0,
+              "K": 78.0,
+              "QS": 7.0,
               "SV": 0.0,
               "HD": 0.0
             }
@@ -1664,16 +1664,16 @@
             "espn_player_id": 4719511,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "games_post_trade": 133,
+              "PA": 240.0,
+              "AB": 221.0,
+              "H": 52.0,
+              "R": 28.0,
+              "HR": 7.0,
+              "RBI": 25.0,
+              "SB": 6.0,
+              "BB": 19.0,
+              "OBP": 0.296,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -1698,8 +1698,8 @@
             "original_pick": "",
             "espn_player_id": 4918156,
             "stats": {
-              "is_pitcher": false,
-              "games_post_trade": 0,
+              "is_pitcher": true,
+              "games_post_trade": 133,
               "PA": 0.0,
               "AB": 0.0,
               "H": 0.0,
@@ -1709,10 +1709,10 @@
               "SB": 0.0,
               "BB": 0.0,
               "OBP": 0.0,
-              "IP": 0.0,
-              "ER": 0.0,
-              "K": 0.0,
-              "QS": 0.0,
+              "IP": 61.7,
+              "ER": 24.0,
+              "K": 75.0,
+              "QS": 5.0,
               "SV": 0.0,
               "HD": 0.0
             }
@@ -1754,16 +1754,16 @@
         "espn_player_id": 4719511,
         "stats": {
           "is_pitcher": false,
-          "games_post_trade": 0,
-          "PA": 0.0,
-          "AB": 0.0,
-          "H": 0.0,
-          "R": 0.0,
-          "HR": 0.0,
-          "RBI": 0.0,
-          "SB": 0.0,
-          "BB": 0.0,
-          "OBP": 0.0,
+          "games_post_trade": 133,
+          "PA": 240.0,
+          "AB": 221.0,
+          "H": 52.0,
+          "R": 28.0,
+          "HR": 7.0,
+          "RBI": 25.0,
+          "SB": 6.0,
+          "BB": 19.0,
+          "OBP": 0.296,
           "IP": 0.0,
           "ER": 0.0,
           "K": 0.0,
@@ -1788,8 +1788,8 @@
         "original_pick": "",
         "espn_player_id": 4918156,
         "stats": {
-          "is_pitcher": false,
-          "games_post_trade": 0,
+          "is_pitcher": true,
+          "games_post_trade": 133,
           "PA": 0.0,
           "AB": 0.0,
           "H": 0.0,
@@ -1799,10 +1799,10 @@
           "SB": 0.0,
           "BB": 0.0,
           "OBP": 0.0,
-          "IP": 0.0,
-          "ER": 0.0,
-          "K": 0.0,
-          "QS": 0.0,
+          "IP": 61.7,
+          "ER": 24.0,
+          "K": 75.0,
+          "QS": 5.0,
           "SV": 0.0,
           "HD": 0.0
         }
@@ -1839,8 +1839,8 @@
         "original_pick": "",
         "espn_player_id": 35241,
         "stats": {
-          "is_pitcher": false,
-          "games_post_trade": 0,
+          "is_pitcher": true,
+          "games_post_trade": 133,
           "PA": 0.0,
           "AB": 0.0,
           "H": 0.0,
@@ -1850,11 +1850,11 @@
           "SB": 0.0,
           "BB": 0.0,
           "OBP": 0.0,
-          "IP": 0.0,
-          "ER": 0.0,
-          "K": 0.0,
-          "QS": 0.0,
-          "SV": 0.0,
+          "IP": 77.3,
+          "ER": 33.0,
+          "K": 46.0,
+          "QS": 6.0,
+          "SV": 3.0,
           "HD": 0.0
         }
       },
@@ -1874,8 +1874,8 @@
         "original_pick": "",
         "espn_player_id": 39667,
         "stats": {
-          "is_pitcher": false,
-          "games_post_trade": 0,
+          "is_pitcher": true,
+          "games_post_trade": 133,
           "PA": 0.0,
           "AB": 0.0,
           "H": 0.0,
@@ -1885,10 +1885,10 @@
           "SB": 0.0,
           "BB": 0.0,
           "OBP": 0.0,
-          "IP": 0.0,
-          "ER": 0.0,
-          "K": 0.0,
-          "QS": 0.0,
+          "IP": 64.3,
+          "ER": 13.0,
+          "K": 78.0,
+          "QS": 7.0,
           "SV": 0.0,
           "HD": 0.0
         }
@@ -1941,8 +1941,8 @@
             "original_pick": "",
             "espn_player_id": 4949041,
             "stats": {
-              "is_pitcher": false,
-              "games_post_trade": 0,
+              "is_pitcher": true,
+              "games_post_trade": 139,
               "PA": 0.0,
               "AB": 0.0,
               "H": 0.0,
@@ -1952,10 +1952,10 @@
               "SB": 0.0,
               "BB": 0.0,
               "OBP": 0.0,
-              "IP": 0.0,
-              "ER": 0.0,
-              "K": 0.0,
-              "QS": 0.0,
+              "IP": 22.7,
+              "ER": 9.0,
+              "K": 28.0,
+              "QS": 2.0,
               "SV": 0.0,
               "HD": 0.0
             }
@@ -1977,16 +1977,16 @@
             "espn_player_id": 35066,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "games_post_trade": 72,
+              "PA": 237.0,
+              "AB": 225.0,
+              "H": 65.0,
+              "R": 22.0,
+              "HR": 2.0,
+              "RBI": 18.0,
+              "SB": 11.0,
+              "BB": 12.0,
+              "OBP": 0.325,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -2029,8 +2029,8 @@
             "original_pick": "",
             "espn_player_id": 42584,
             "stats": {
-              "is_pitcher": false,
-              "games_post_trade": 0,
+              "is_pitcher": true,
+              "games_post_trade": 139,
               "PA": 0.0,
               "AB": 0.0,
               "H": 0.0,
@@ -2040,10 +2040,10 @@
               "SB": 0.0,
               "BB": 0.0,
               "OBP": 0.0,
-              "IP": 0.0,
-              "ER": 0.0,
-              "K": 0.0,
-              "QS": 0.0,
+              "IP": 72.7,
+              "ER": 15.0,
+              "K": 76.0,
+              "QS": 8.0,
               "SV": 0.0,
               "HD": 0.0
             }
@@ -2065,16 +2065,16 @@
             "espn_player_id": 32767,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "games_post_trade": 139,
+              "PA": 278.0,
+              "AB": 254.0,
+              "H": 58.0,
+              "R": 35.0,
+              "HR": 16.0,
+              "RBI": 35.0,
+              "SB": 2.0,
+              "BB": 24.0,
+              "OBP": 0.295,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -2121,8 +2121,8 @@
             "original_pick": "",
             "espn_player_id": 42584,
             "stats": {
-              "is_pitcher": false,
-              "games_post_trade": 0,
+              "is_pitcher": true,
+              "games_post_trade": 139,
               "PA": 0.0,
               "AB": 0.0,
               "H": 0.0,
@@ -2132,10 +2132,10 @@
               "SB": 0.0,
               "BB": 0.0,
               "OBP": 0.0,
-              "IP": 0.0,
-              "ER": 0.0,
-              "K": 0.0,
-              "QS": 0.0,
+              "IP": 72.7,
+              "ER": 15.0,
+              "K": 76.0,
+              "QS": 8.0,
               "SV": 0.0,
               "HD": 0.0
             }
@@ -2157,16 +2157,16 @@
             "espn_player_id": 32767,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "games_post_trade": 139,
+              "PA": 278.0,
+              "AB": 254.0,
+              "H": 58.0,
+              "R": 35.0,
+              "HR": 16.0,
+              "RBI": 35.0,
+              "SB": 2.0,
+              "BB": 24.0,
+              "OBP": 0.295,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -2209,8 +2209,8 @@
             "original_pick": "",
             "espn_player_id": 4949041,
             "stats": {
-              "is_pitcher": false,
-              "games_post_trade": 0,
+              "is_pitcher": true,
+              "games_post_trade": 139,
               "PA": 0.0,
               "AB": 0.0,
               "H": 0.0,
@@ -2220,10 +2220,10 @@
               "SB": 0.0,
               "BB": 0.0,
               "OBP": 0.0,
-              "IP": 0.0,
-              "ER": 0.0,
-              "K": 0.0,
-              "QS": 0.0,
+              "IP": 22.7,
+              "ER": 9.0,
+              "K": 28.0,
+              "QS": 2.0,
               "SV": 0.0,
               "HD": 0.0
             }
@@ -2245,16 +2245,16 @@
             "espn_player_id": 35066,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "games_post_trade": 72,
+              "PA": 237.0,
+              "AB": 225.0,
+              "H": 65.0,
+              "R": 22.0,
+              "HR": 2.0,
+              "RBI": 18.0,
+              "SB": 11.0,
+              "BB": 12.0,
+              "OBP": 0.325,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -2299,8 +2299,8 @@
         "original_pick": "",
         "espn_player_id": 4949041,
         "stats": {
-          "is_pitcher": false,
-          "games_post_trade": 0,
+          "is_pitcher": true,
+          "games_post_trade": 139,
           "PA": 0.0,
           "AB": 0.0,
           "H": 0.0,
@@ -2310,10 +2310,10 @@
           "SB": 0.0,
           "BB": 0.0,
           "OBP": 0.0,
-          "IP": 0.0,
-          "ER": 0.0,
-          "K": 0.0,
-          "QS": 0.0,
+          "IP": 22.7,
+          "ER": 9.0,
+          "K": 28.0,
+          "QS": 2.0,
           "SV": 0.0,
           "HD": 0.0
         }
@@ -2335,16 +2335,16 @@
         "espn_player_id": 35066,
         "stats": {
           "is_pitcher": false,
-          "games_post_trade": 0,
-          "PA": 0.0,
-          "AB": 0.0,
-          "H": 0.0,
-          "R": 0.0,
-          "HR": 0.0,
-          "RBI": 0.0,
-          "SB": 0.0,
-          "BB": 0.0,
-          "OBP": 0.0,
+          "games_post_trade": 72,
+          "PA": 237.0,
+          "AB": 225.0,
+          "H": 65.0,
+          "R": 22.0,
+          "HR": 2.0,
+          "RBI": 18.0,
+          "SB": 11.0,
+          "BB": 12.0,
+          "OBP": 0.325,
           "IP": 0.0,
           "ER": 0.0,
           "K": 0.0,
@@ -2385,8 +2385,8 @@
         "original_pick": "",
         "espn_player_id": 42584,
         "stats": {
-          "is_pitcher": false,
-          "games_post_trade": 0,
+          "is_pitcher": true,
+          "games_post_trade": 139,
           "PA": 0.0,
           "AB": 0.0,
           "H": 0.0,
@@ -2396,10 +2396,10 @@
           "SB": 0.0,
           "BB": 0.0,
           "OBP": 0.0,
-          "IP": 0.0,
-          "ER": 0.0,
-          "K": 0.0,
-          "QS": 0.0,
+          "IP": 72.7,
+          "ER": 15.0,
+          "K": 76.0,
+          "QS": 8.0,
           "SV": 0.0,
           "HD": 0.0
         }
@@ -2421,16 +2421,16 @@
         "espn_player_id": 32767,
         "stats": {
           "is_pitcher": false,
-          "games_post_trade": 0,
-          "PA": 0.0,
-          "AB": 0.0,
-          "H": 0.0,
-          "R": 0.0,
-          "HR": 0.0,
-          "RBI": 0.0,
-          "SB": 0.0,
-          "BB": 0.0,
-          "OBP": 0.0,
+          "games_post_trade": 139,
+          "PA": 278.0,
+          "AB": 254.0,
+          "H": 58.0,
+          "R": 35.0,
+          "HR": 16.0,
+          "RBI": 35.0,
+          "SB": 2.0,
+          "BB": 24.0,
+          "OBP": 0.295,
           "IP": 0.0,
           "ER": 0.0,
           "K": 0.0,
@@ -2541,16 +2541,16 @@
             "espn_player_id": 32512,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
+              "games_post_trade": 139,
+              "PA": 213.0,
+              "AB": 191.0,
+              "H": 45.0,
+              "R": 27.0,
+              "HR": 5.0,
+              "RBI": 22.0,
               "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "BB": 22.0,
+              "OBP": 0.315,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -2598,16 +2598,16 @@
             "espn_player_id": 32512,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
+              "games_post_trade": 139,
+              "PA": 213.0,
+              "AB": 191.0,
+              "H": 45.0,
+              "R": 27.0,
+              "HR": 5.0,
+              "RBI": 22.0,
               "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "BB": 22.0,
+              "OBP": 0.315,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -2757,16 +2757,16 @@
         "espn_player_id": 32512,
         "stats": {
           "is_pitcher": false,
-          "games_post_trade": 0,
-          "PA": 0.0,
-          "AB": 0.0,
-          "H": 0.0,
-          "R": 0.0,
-          "HR": 0.0,
-          "RBI": 0.0,
+          "games_post_trade": 139,
+          "PA": 213.0,
+          "AB": 191.0,
+          "H": 45.0,
+          "R": 27.0,
+          "HR": 5.0,
+          "RBI": 22.0,
           "SB": 0.0,
-          "BB": 0.0,
-          "OBP": 0.0,
+          "BB": 22.0,
+          "OBP": 0.315,
           "IP": 0.0,
           "ER": 0.0,
           "K": 0.0,
@@ -2826,16 +2826,16 @@
             "espn_player_id": 41889,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "games_post_trade": 169,
+              "PA": 393.0,
+              "AB": 356.0,
+              "H": 80.0,
+              "R": 54.0,
+              "HR": 12.0,
+              "RBI": 41.0,
+              "SB": 5.0,
+              "BB": 37.0,
+              "OBP": 0.298,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -2860,8 +2860,8 @@
             "original_pick": "",
             "espn_player_id": 42450,
             "stats": {
-              "is_pitcher": false,
-              "games_post_trade": 0,
+              "is_pitcher": true,
+              "games_post_trade": 169,
               "PA": 0.0,
               "AB": 0.0,
               "H": 0.0,
@@ -2871,10 +2871,10 @@
               "SB": 0.0,
               "BB": 0.0,
               "OBP": 0.0,
-              "IP": 0.0,
-              "ER": 0.0,
-              "K": 0.0,
-              "QS": 0.0,
+              "IP": 62.3,
+              "ER": 38.0,
+              "K": 67.0,
+              "QS": 3.0,
               "SV": 0.0,
               "HD": 0.0
             }
@@ -2898,16 +2898,16 @@
             "espn_player_id": 4872595,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
+              "games_post_trade": 169,
+              "PA": 302.0,
+              "AB": 254.0,
+              "H": 46.0,
+              "R": 39.0,
+              "HR": 15.0,
+              "RBI": 36.0,
               "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "BB": 48.0,
+              "OBP": 0.311,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -2933,16 +2933,16 @@
             "espn_player_id": 31127,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
+              "games_post_trade": 3,
+              "PA": 12.0,
+              "AB": 12.0,
+              "H": 1.0,
+              "R": 1.0,
               "HR": 0.0,
               "RBI": 0.0,
               "SB": 0.0,
               "BB": 0.0,
-              "OBP": 0.0,
+              "OBP": 0.083,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -2974,16 +2974,16 @@
             "espn_player_id": 4872595,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
+              "games_post_trade": 169,
+              "PA": 302.0,
+              "AB": 254.0,
+              "H": 46.0,
+              "R": 39.0,
+              "HR": 15.0,
+              "RBI": 36.0,
               "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "BB": 48.0,
+              "OBP": 0.311,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -3009,16 +3009,16 @@
             "espn_player_id": 31127,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
+              "games_post_trade": 3,
+              "PA": 12.0,
+              "AB": 12.0,
+              "H": 1.0,
+              "R": 1.0,
               "HR": 0.0,
               "RBI": 0.0,
               "SB": 0.0,
               "BB": 0.0,
-              "OBP": 0.0,
+              "OBP": 0.083,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -3046,16 +3046,16 @@
             "espn_player_id": 41889,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "games_post_trade": 169,
+              "PA": 393.0,
+              "AB": 356.0,
+              "H": 80.0,
+              "R": 54.0,
+              "HR": 12.0,
+              "RBI": 41.0,
+              "SB": 5.0,
+              "BB": 37.0,
+              "OBP": 0.298,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -3080,8 +3080,8 @@
             "original_pick": "",
             "espn_player_id": 42450,
             "stats": {
-              "is_pitcher": false,
-              "games_post_trade": 0,
+              "is_pitcher": true,
+              "games_post_trade": 169,
               "PA": 0.0,
               "AB": 0.0,
               "H": 0.0,
@@ -3091,10 +3091,10 @@
               "SB": 0.0,
               "BB": 0.0,
               "OBP": 0.0,
-              "IP": 0.0,
-              "ER": 0.0,
-              "K": 0.0,
-              "QS": 0.0,
+              "IP": 62.3,
+              "ER": 38.0,
+              "K": 67.0,
+              "QS": 3.0,
               "SV": 0.0,
               "HD": 0.0
             }
@@ -3120,16 +3120,16 @@
         "espn_player_id": 4872595,
         "stats": {
           "is_pitcher": false,
-          "games_post_trade": 0,
-          "PA": 0.0,
-          "AB": 0.0,
-          "H": 0.0,
-          "R": 0.0,
-          "HR": 0.0,
-          "RBI": 0.0,
+          "games_post_trade": 169,
+          "PA": 302.0,
+          "AB": 254.0,
+          "H": 46.0,
+          "R": 39.0,
+          "HR": 15.0,
+          "RBI": 36.0,
           "SB": 0.0,
-          "BB": 0.0,
-          "OBP": 0.0,
+          "BB": 48.0,
+          "OBP": 0.311,
           "IP": 0.0,
           "ER": 0.0,
           "K": 0.0,
@@ -3155,16 +3155,16 @@
         "espn_player_id": 41889,
         "stats": {
           "is_pitcher": false,
-          "games_post_trade": 0,
-          "PA": 0.0,
-          "AB": 0.0,
-          "H": 0.0,
-          "R": 0.0,
-          "HR": 0.0,
-          "RBI": 0.0,
-          "SB": 0.0,
-          "BB": 0.0,
-          "OBP": 0.0,
+          "games_post_trade": 169,
+          "PA": 393.0,
+          "AB": 356.0,
+          "H": 80.0,
+          "R": 54.0,
+          "HR": 12.0,
+          "RBI": 41.0,
+          "SB": 5.0,
+          "BB": 37.0,
+          "OBP": 0.298,
           "IP": 0.0,
           "ER": 0.0,
           "K": 0.0,
@@ -3190,16 +3190,16 @@
         "espn_player_id": 31127,
         "stats": {
           "is_pitcher": false,
-          "games_post_trade": 0,
-          "PA": 0.0,
-          "AB": 0.0,
-          "H": 0.0,
-          "R": 0.0,
+          "games_post_trade": 3,
+          "PA": 12.0,
+          "AB": 12.0,
+          "H": 1.0,
+          "R": 1.0,
           "HR": 0.0,
           "RBI": 0.0,
           "SB": 0.0,
           "BB": 0.0,
-          "OBP": 0.0,
+          "OBP": 0.083,
           "IP": 0.0,
           "ER": 0.0,
           "K": 0.0,
@@ -3224,8 +3224,8 @@
         "original_pick": "",
         "espn_player_id": 42450,
         "stats": {
-          "is_pitcher": false,
-          "games_post_trade": 0,
+          "is_pitcher": true,
+          "games_post_trade": 169,
           "PA": 0.0,
           "AB": 0.0,
           "H": 0.0,
@@ -3235,10 +3235,10 @@
           "SB": 0.0,
           "BB": 0.0,
           "OBP": 0.0,
-          "IP": 0.0,
-          "ER": 0.0,
-          "K": 0.0,
-          "QS": 0.0,
+          "IP": 62.3,
+          "ER": 38.0,
+          "K": 67.0,
+          "QS": 3.0,
           "SV": 0.0,
           "HD": 0.0
         }
@@ -3278,16 +3278,16 @@
             "espn_player_id": 33039,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "games_post_trade": 60,
+              "PA": 197.0,
+              "AB": 184.0,
+              "H": 48.0,
+              "R": 26.0,
+              "HR": 7.0,
+              "RBI": 19.0,
+              "SB": 1.0,
+              "BB": 13.0,
+              "OBP": 0.31,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -3314,8 +3314,8 @@
             "original_pick": "",
             "espn_player_id": 41509,
             "stats": {
-              "is_pitcher": false,
-              "games_post_trade": 0,
+              "is_pitcher": true,
+              "games_post_trade": 107,
               "PA": 0.0,
               "AB": 0.0,
               "H": 0.0,
@@ -3325,11 +3325,11 @@
               "SB": 0.0,
               "BB": 0.0,
               "OBP": 0.0,
-              "IP": 0.0,
-              "ER": 0.0,
-              "K": 0.0,
+              "IP": 34.7,
+              "ER": 17.0,
+              "K": 33.0,
               "QS": 0.0,
-              "SV": 0.0,
+              "SV": 21.0,
               "HD": 0.0
             }
           }
@@ -3355,8 +3355,8 @@
             "original_pick": "",
             "espn_player_id": 41509,
             "stats": {
-              "is_pitcher": false,
-              "games_post_trade": 0,
+              "is_pitcher": true,
+              "games_post_trade": 107,
               "PA": 0.0,
               "AB": 0.0,
               "H": 0.0,
@@ -3366,11 +3366,11 @@
               "SB": 0.0,
               "BB": 0.0,
               "OBP": 0.0,
-              "IP": 0.0,
-              "ER": 0.0,
-              "K": 0.0,
+              "IP": 34.7,
+              "ER": 17.0,
+              "K": 33.0,
               "QS": 0.0,
-              "SV": 0.0,
+              "SV": 21.0,
               "HD": 0.0
             }
           }
@@ -3393,16 +3393,16 @@
             "espn_player_id": 33039,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "games_post_trade": 60,
+              "PA": 197.0,
+              "AB": 184.0,
+              "H": 48.0,
+              "R": 26.0,
+              "HR": 7.0,
+              "RBI": 19.0,
+              "SB": 1.0,
+              "BB": 13.0,
+              "OBP": 0.31,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -3431,8 +3431,8 @@
         "original_pick": "",
         "espn_player_id": 41509,
         "stats": {
-          "is_pitcher": false,
-          "games_post_trade": 0,
+          "is_pitcher": true,
+          "games_post_trade": 107,
           "PA": 0.0,
           "AB": 0.0,
           "H": 0.0,
@@ -3442,11 +3442,11 @@
           "SB": 0.0,
           "BB": 0.0,
           "OBP": 0.0,
-          "IP": 0.0,
-          "ER": 0.0,
-          "K": 0.0,
+          "IP": 34.7,
+          "ER": 17.0,
+          "K": 33.0,
           "QS": 0.0,
-          "SV": 0.0,
+          "SV": 21.0,
           "HD": 0.0
         }
       },
@@ -3467,16 +3467,16 @@
         "espn_player_id": 33039,
         "stats": {
           "is_pitcher": false,
-          "games_post_trade": 0,
-          "PA": 0.0,
-          "AB": 0.0,
-          "H": 0.0,
-          "R": 0.0,
-          "HR": 0.0,
-          "RBI": 0.0,
-          "SB": 0.0,
-          "BB": 0.0,
-          "OBP": 0.0,
+          "games_post_trade": 60,
+          "PA": 197.0,
+          "AB": 184.0,
+          "H": 48.0,
+          "R": 26.0,
+          "HR": 7.0,
+          "RBI": 19.0,
+          "SB": 1.0,
+          "BB": 13.0,
+          "OBP": 0.31,
           "IP": 0.0,
           "ER": 0.0,
           "K": 0.0,
@@ -3534,16 +3534,16 @@
             "espn_player_id": 41217,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "games_post_trade": 69,
+              "PA": 223.0,
+              "AB": 213.0,
+              "H": 48.0,
+              "R": 18.0,
+              "HR": 5.0,
+              "RBI": 20.0,
+              "SB": 4.0,
+              "BB": 10.0,
+              "OBP": 0.26,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -3571,16 +3571,16 @@
             "espn_player_id": 33912,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "games_post_trade": 45,
+              "PA": 149.0,
+              "AB": 135.0,
+              "H": 32.0,
+              "R": 13.0,
+              "HR": 2.0,
+              "RBI": 10.0,
+              "SB": 2.0,
+              "BB": 14.0,
+              "OBP": 0.309,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -3612,16 +3612,16 @@
             "espn_player_id": 33912,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "games_post_trade": 45,
+              "PA": 149.0,
+              "AB": 135.0,
+              "H": 32.0,
+              "R": 13.0,
+              "HR": 2.0,
+              "RBI": 10.0,
+              "SB": 2.0,
+              "BB": 14.0,
+              "OBP": 0.309,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -3665,16 +3665,16 @@
             "espn_player_id": 41217,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "games_post_trade": 69,
+              "PA": 223.0,
+              "AB": 213.0,
+              "H": 48.0,
+              "R": 18.0,
+              "HR": 5.0,
+              "RBI": 20.0,
+              "SB": 4.0,
+              "BB": 10.0,
+              "OBP": 0.26,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -3704,16 +3704,16 @@
         "espn_player_id": 33912,
         "stats": {
           "is_pitcher": false,
-          "games_post_trade": 0,
-          "PA": 0.0,
-          "AB": 0.0,
-          "H": 0.0,
-          "R": 0.0,
-          "HR": 0.0,
-          "RBI": 0.0,
-          "SB": 0.0,
-          "BB": 0.0,
-          "OBP": 0.0,
+          "games_post_trade": 45,
+          "PA": 149.0,
+          "AB": 135.0,
+          "H": 32.0,
+          "R": 13.0,
+          "HR": 2.0,
+          "RBI": 10.0,
+          "SB": 2.0,
+          "BB": 14.0,
+          "OBP": 0.309,
           "IP": 0.0,
           "ER": 0.0,
           "K": 0.0,
@@ -3755,16 +3755,16 @@
         "espn_player_id": 41217,
         "stats": {
           "is_pitcher": false,
-          "games_post_trade": 0,
-          "PA": 0.0,
-          "AB": 0.0,
-          "H": 0.0,
-          "R": 0.0,
-          "HR": 0.0,
-          "RBI": 0.0,
-          "SB": 0.0,
-          "BB": 0.0,
-          "OBP": 0.0,
+          "games_post_trade": 69,
+          "PA": 223.0,
+          "AB": 213.0,
+          "H": 48.0,
+          "R": 18.0,
+          "HR": 5.0,
+          "RBI": 20.0,
+          "SB": 4.0,
+          "BB": 10.0,
+          "OBP": 0.26,
           "IP": 0.0,
           "ER": 0.0,
           "K": 0.0,
@@ -3808,16 +3808,16 @@
             "espn_player_id": 33192,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
+              "games_post_trade": 173,
+              "PA": 24.0,
+              "AB": 23.0,
+              "H": 4.0,
+              "R": 2.0,
+              "HR": 1.0,
+              "RBI": 3.0,
               "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "BB": 1.0,
+              "OBP": 0.208,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -3845,16 +3845,16 @@
             "espn_player_id": 32767,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
+              "games_post_trade": 34,
+              "PA": 125.0,
+              "AB": 113.0,
+              "H": 30.0,
+              "R": 17.0,
+              "HR": 8.0,
+              "RBI": 11.0,
               "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "BB": 12.0,
+              "OBP": 0.336,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -3886,16 +3886,16 @@
             "espn_player_id": 32767,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
+              "games_post_trade": 34,
+              "PA": 125.0,
+              "AB": 113.0,
+              "H": 30.0,
+              "R": 17.0,
+              "HR": 8.0,
+              "RBI": 11.0,
               "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "BB": 12.0,
+              "OBP": 0.336,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -3923,16 +3923,16 @@
             "espn_player_id": 33192,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
+              "games_post_trade": 173,
+              "PA": 24.0,
+              "AB": 23.0,
+              "H": 4.0,
+              "R": 2.0,
+              "HR": 1.0,
+              "RBI": 3.0,
               "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "BB": 1.0,
+              "OBP": 0.208,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -3962,16 +3962,16 @@
         "espn_player_id": 33192,
         "stats": {
           "is_pitcher": false,
-          "games_post_trade": 0,
-          "PA": 0.0,
-          "AB": 0.0,
-          "H": 0.0,
-          "R": 0.0,
-          "HR": 0.0,
-          "RBI": 0.0,
+          "games_post_trade": 173,
+          "PA": 24.0,
+          "AB": 23.0,
+          "H": 4.0,
+          "R": 2.0,
+          "HR": 1.0,
+          "RBI": 3.0,
           "SB": 0.0,
-          "BB": 0.0,
-          "OBP": 0.0,
+          "BB": 1.0,
+          "OBP": 0.208,
           "IP": 0.0,
           "ER": 0.0,
           "K": 0.0,
@@ -3997,16 +3997,16 @@
         "espn_player_id": 32767,
         "stats": {
           "is_pitcher": false,
-          "games_post_trade": 0,
-          "PA": 0.0,
-          "AB": 0.0,
-          "H": 0.0,
-          "R": 0.0,
-          "HR": 0.0,
-          "RBI": 0.0,
+          "games_post_trade": 34,
+          "PA": 125.0,
+          "AB": 113.0,
+          "H": 30.0,
+          "R": 17.0,
+          "HR": 8.0,
+          "RBI": 11.0,
           "SB": 0.0,
-          "BB": 0.0,
-          "OBP": 0.0,
+          "BB": 12.0,
+          "OBP": 0.336,
           "IP": 0.0,
           "ER": 0.0,
           "K": 0.0,
@@ -4049,8 +4049,8 @@
             "original_pick": "",
             "espn_player_id": 40939,
             "stats": {
-              "is_pitcher": false,
-              "games_post_trade": 0,
+              "is_pitcher": true,
+              "games_post_trade": 119,
               "PA": 0.0,
               "AB": 0.0,
               "H": 0.0,
@@ -4060,12 +4060,12 @@
               "SB": 0.0,
               "BB": 0.0,
               "OBP": 0.0,
-              "IP": 0.0,
-              "ER": 0.0,
-              "K": 0.0,
+              "IP": 35.7,
+              "ER": 15.0,
+              "K": 55.0,
               "QS": 0.0,
-              "SV": 0.0,
-              "HD": 0.0
+              "SV": 19.0,
+              "HD": 1.0
             }
           }
         ],
@@ -4086,8 +4086,8 @@
             "original_pick": "",
             "espn_player_id": 41199,
             "stats": {
-              "is_pitcher": false,
-              "games_post_trade": 0,
+              "is_pitcher": true,
+              "games_post_trade": 119,
               "PA": 0.0,
               "AB": 0.0,
               "H": 0.0,
@@ -4097,10 +4097,10 @@
               "SB": 0.0,
               "BB": 0.0,
               "OBP": 0.0,
-              "IP": 0.0,
-              "ER": 0.0,
-              "K": 0.0,
-              "QS": 0.0,
+              "IP": 68.0,
+              "ER": 30.0,
+              "K": 56.0,
+              "QS": 3.0,
               "SV": 0.0,
               "HD": 0.0
             }
@@ -4127,8 +4127,8 @@
             "original_pick": "",
             "espn_player_id": 41199,
             "stats": {
-              "is_pitcher": false,
-              "games_post_trade": 0,
+              "is_pitcher": true,
+              "games_post_trade": 119,
               "PA": 0.0,
               "AB": 0.0,
               "H": 0.0,
@@ -4138,10 +4138,10 @@
               "SB": 0.0,
               "BB": 0.0,
               "OBP": 0.0,
-              "IP": 0.0,
-              "ER": 0.0,
-              "K": 0.0,
-              "QS": 0.0,
+              "IP": 68.0,
+              "ER": 30.0,
+              "K": 56.0,
+              "QS": 3.0,
               "SV": 0.0,
               "HD": 0.0
             }
@@ -4164,8 +4164,8 @@
             "original_pick": "",
             "espn_player_id": 40939,
             "stats": {
-              "is_pitcher": false,
-              "games_post_trade": 0,
+              "is_pitcher": true,
+              "games_post_trade": 119,
               "PA": 0.0,
               "AB": 0.0,
               "H": 0.0,
@@ -4175,12 +4175,12 @@
               "SB": 0.0,
               "BB": 0.0,
               "OBP": 0.0,
-              "IP": 0.0,
-              "ER": 0.0,
-              "K": 0.0,
+              "IP": 35.7,
+              "ER": 15.0,
+              "K": 55.0,
               "QS": 0.0,
-              "SV": 0.0,
-              "HD": 0.0
+              "SV": 19.0,
+              "HD": 1.0
             }
           }
         ]
@@ -4203,8 +4203,8 @@
         "original_pick": "",
         "espn_player_id": 41199,
         "stats": {
-          "is_pitcher": false,
-          "games_post_trade": 0,
+          "is_pitcher": true,
+          "games_post_trade": 119,
           "PA": 0.0,
           "AB": 0.0,
           "H": 0.0,
@@ -4214,10 +4214,10 @@
           "SB": 0.0,
           "BB": 0.0,
           "OBP": 0.0,
-          "IP": 0.0,
-          "ER": 0.0,
-          "K": 0.0,
-          "QS": 0.0,
+          "IP": 68.0,
+          "ER": 30.0,
+          "K": 56.0,
+          "QS": 3.0,
           "SV": 0.0,
           "HD": 0.0
         }
@@ -4238,8 +4238,8 @@
         "original_pick": "",
         "espn_player_id": 40939,
         "stats": {
-          "is_pitcher": false,
-          "games_post_trade": 0,
+          "is_pitcher": true,
+          "games_post_trade": 119,
           "PA": 0.0,
           "AB": 0.0,
           "H": 0.0,
@@ -4249,12 +4249,12 @@
           "SB": 0.0,
           "BB": 0.0,
           "OBP": 0.0,
-          "IP": 0.0,
-          "ER": 0.0,
-          "K": 0.0,
+          "IP": 35.7,
+          "ER": 15.0,
+          "K": 55.0,
           "QS": 0.0,
-          "SV": 0.0,
-          "HD": 0.0
+          "SV": 19.0,
+          "HD": 1.0
         }
       }
     ]
@@ -4291,8 +4291,8 @@
             "original_pick": "",
             "espn_player_id": 5080761,
             "stats": {
-              "is_pitcher": false,
-              "games_post_trade": 0,
+              "is_pitcher": true,
+              "games_post_trade": 188,
               "PA": 0.0,
               "AB": 0.0,
               "H": 0.0,
@@ -4302,10 +4302,10 @@
               "SB": 0.0,
               "BB": 0.0,
               "OBP": 0.0,
-              "IP": 0.0,
-              "ER": 0.0,
-              "K": 0.0,
-              "QS": 0.0,
+              "IP": 117.7,
+              "ER": 23.0,
+              "K": 164.0,
+              "QS": 13.0,
               "SV": 0.0,
               "HD": 0.0
             }
@@ -4327,16 +4327,16 @@
             "espn_player_id": 5007707,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "games_post_trade": 188,
+              "PA": 407.0,
+              "AB": 364.0,
+              "H": 85.0,
+              "R": 45.0,
+              "HR": 12.0,
+              "RBI": 47.0,
+              "SB": 12.0,
+              "BB": 43.0,
+              "OBP": 0.314,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -4362,16 +4362,16 @@
             "espn_player_id": 42507,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "games_post_trade": 188,
+              "PA": 454.0,
+              "AB": 402.0,
+              "H": 90.0,
+              "R": 61.0,
+              "HR": 13.0,
+              "RBI": 34.0,
+              "SB": 4.0,
+              "BB": 52.0,
+              "OBP": 0.313,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -4399,16 +4399,16 @@
             "espn_player_id": 33192,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
+              "games_post_trade": 15,
+              "PA": 26.0,
+              "AB": 22.0,
+              "H": 5.0,
+              "R": 2.0,
               "HR": 0.0,
-              "RBI": 0.0,
+              "RBI": 6.0,
               "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "BB": 4.0,
+              "OBP": 0.346,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -4434,16 +4434,16 @@
             "espn_player_id": 4142424,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "games_post_trade": 188,
+              "PA": 461.0,
+              "AB": 400.0,
+              "H": 112.0,
+              "R": 74.0,
+              "HR": 19.0,
+              "RBI": 69.0,
+              "SB": 3.0,
+              "BB": 61.0,
+              "OBP": 0.375,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -4475,16 +4475,16 @@
             "espn_player_id": 33192,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
+              "games_post_trade": 15,
+              "PA": 26.0,
+              "AB": 22.0,
+              "H": 5.0,
+              "R": 2.0,
               "HR": 0.0,
-              "RBI": 0.0,
+              "RBI": 6.0,
               "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "BB": 4.0,
+              "OBP": 0.346,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -4510,16 +4510,16 @@
             "espn_player_id": 4142424,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "games_post_trade": 188,
+              "PA": 461.0,
+              "AB": 400.0,
+              "H": 112.0,
+              "R": 74.0,
+              "HR": 19.0,
+              "RBI": 69.0,
+              "SB": 3.0,
+              "BB": 61.0,
+              "OBP": 0.375,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -4546,8 +4546,8 @@
             "original_pick": "",
             "espn_player_id": 5080761,
             "stats": {
-              "is_pitcher": false,
-              "games_post_trade": 0,
+              "is_pitcher": true,
+              "games_post_trade": 188,
               "PA": 0.0,
               "AB": 0.0,
               "H": 0.0,
@@ -4557,10 +4557,10 @@
               "SB": 0.0,
               "BB": 0.0,
               "OBP": 0.0,
-              "IP": 0.0,
-              "ER": 0.0,
-              "K": 0.0,
-              "QS": 0.0,
+              "IP": 117.7,
+              "ER": 23.0,
+              "K": 164.0,
+              "QS": 13.0,
               "SV": 0.0,
               "HD": 0.0
             }
@@ -4582,16 +4582,16 @@
             "espn_player_id": 5007707,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "games_post_trade": 188,
+              "PA": 407.0,
+              "AB": 364.0,
+              "H": 85.0,
+              "R": 45.0,
+              "HR": 12.0,
+              "RBI": 47.0,
+              "SB": 12.0,
+              "BB": 43.0,
+              "OBP": 0.314,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -4617,16 +4617,16 @@
             "espn_player_id": 42507,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "games_post_trade": 188,
+              "PA": 454.0,
+              "AB": 402.0,
+              "H": 90.0,
+              "R": 61.0,
+              "HR": 13.0,
+              "RBI": 34.0,
+              "SB": 4.0,
+              "BB": 52.0,
+              "OBP": 0.313,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -4656,16 +4656,16 @@
         "espn_player_id": 33192,
         "stats": {
           "is_pitcher": false,
-          "games_post_trade": 0,
-          "PA": 0.0,
-          "AB": 0.0,
-          "H": 0.0,
-          "R": 0.0,
+          "games_post_trade": 15,
+          "PA": 26.0,
+          "AB": 22.0,
+          "H": 5.0,
+          "R": 2.0,
           "HR": 0.0,
-          "RBI": 0.0,
+          "RBI": 6.0,
           "SB": 0.0,
-          "BB": 0.0,
-          "OBP": 0.0,
+          "BB": 4.0,
+          "OBP": 0.346,
           "IP": 0.0,
           "ER": 0.0,
           "K": 0.0,
@@ -4690,8 +4690,8 @@
         "original_pick": "",
         "espn_player_id": 5080761,
         "stats": {
-          "is_pitcher": false,
-          "games_post_trade": 0,
+          "is_pitcher": true,
+          "games_post_trade": 188,
           "PA": 0.0,
           "AB": 0.0,
           "H": 0.0,
@@ -4701,10 +4701,10 @@
           "SB": 0.0,
           "BB": 0.0,
           "OBP": 0.0,
-          "IP": 0.0,
-          "ER": 0.0,
-          "K": 0.0,
-          "QS": 0.0,
+          "IP": 117.7,
+          "ER": 23.0,
+          "K": 164.0,
+          "QS": 13.0,
           "SV": 0.0,
           "HD": 0.0
         }
@@ -4726,16 +4726,16 @@
         "espn_player_id": 5007707,
         "stats": {
           "is_pitcher": false,
-          "games_post_trade": 0,
-          "PA": 0.0,
-          "AB": 0.0,
-          "H": 0.0,
-          "R": 0.0,
-          "HR": 0.0,
-          "RBI": 0.0,
-          "SB": 0.0,
-          "BB": 0.0,
-          "OBP": 0.0,
+          "games_post_trade": 188,
+          "PA": 407.0,
+          "AB": 364.0,
+          "H": 85.0,
+          "R": 45.0,
+          "HR": 12.0,
+          "RBI": 47.0,
+          "SB": 12.0,
+          "BB": 43.0,
+          "OBP": 0.314,
           "IP": 0.0,
           "ER": 0.0,
           "K": 0.0,
@@ -4761,16 +4761,16 @@
         "espn_player_id": 42507,
         "stats": {
           "is_pitcher": false,
-          "games_post_trade": 0,
-          "PA": 0.0,
-          "AB": 0.0,
-          "H": 0.0,
-          "R": 0.0,
-          "HR": 0.0,
-          "RBI": 0.0,
-          "SB": 0.0,
-          "BB": 0.0,
-          "OBP": 0.0,
+          "games_post_trade": 188,
+          "PA": 454.0,
+          "AB": 402.0,
+          "H": 90.0,
+          "R": 61.0,
+          "HR": 13.0,
+          "RBI": 34.0,
+          "SB": 4.0,
+          "BB": 52.0,
+          "OBP": 0.313,
           "IP": 0.0,
           "ER": 0.0,
           "K": 0.0,
@@ -4796,16 +4796,16 @@
         "espn_player_id": 4142424,
         "stats": {
           "is_pitcher": false,
-          "games_post_trade": 0,
-          "PA": 0.0,
-          "AB": 0.0,
-          "H": 0.0,
-          "R": 0.0,
-          "HR": 0.0,
-          "RBI": 0.0,
-          "SB": 0.0,
-          "BB": 0.0,
-          "OBP": 0.0,
+          "games_post_trade": 188,
+          "PA": 461.0,
+          "AB": 400.0,
+          "H": 112.0,
+          "R": 74.0,
+          "HR": 19.0,
+          "RBI": 69.0,
+          "SB": 3.0,
+          "BB": 61.0,
+          "OBP": 0.375,
           "IP": 0.0,
           "ER": 0.0,
           "K": 0.0,
@@ -4849,16 +4849,16 @@
             "espn_player_id": 42404,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "games_post_trade": 193,
+              "PA": 469.0,
+              "AB": 424.0,
+              "H": 94.0,
+              "R": 58.0,
+              "HR": 15.0,
+              "RBI": 54.0,
+              "SB": 15.0,
+              "BB": 45.0,
+              "OBP": 0.296,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -4886,16 +4886,16 @@
             "espn_player_id": 4684778,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "games_post_trade": 193,
+              "PA": 463.0,
+              "AB": 432.0,
+              "H": 111.0,
+              "R": 63.0,
+              "HR": 16.0,
+              "RBI": 68.0,
+              "SB": 15.0,
+              "BB": 31.0,
+              "OBP": 0.307,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -4927,16 +4927,16 @@
             "espn_player_id": 4684778,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "games_post_trade": 193,
+              "PA": 463.0,
+              "AB": 432.0,
+              "H": 111.0,
+              "R": 63.0,
+              "HR": 16.0,
+              "RBI": 68.0,
+              "SB": 15.0,
+              "BB": 31.0,
+              "OBP": 0.307,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -4964,16 +4964,16 @@
             "espn_player_id": 42404,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "games_post_trade": 193,
+              "PA": 469.0,
+              "AB": 424.0,
+              "H": 94.0,
+              "R": 58.0,
+              "HR": 15.0,
+              "RBI": 54.0,
+              "SB": 15.0,
+              "BB": 45.0,
+              "OBP": 0.296,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -5003,16 +5003,16 @@
         "espn_player_id": 42404,
         "stats": {
           "is_pitcher": false,
-          "games_post_trade": 0,
-          "PA": 0.0,
-          "AB": 0.0,
-          "H": 0.0,
-          "R": 0.0,
-          "HR": 0.0,
-          "RBI": 0.0,
-          "SB": 0.0,
-          "BB": 0.0,
-          "OBP": 0.0,
+          "games_post_trade": 193,
+          "PA": 469.0,
+          "AB": 424.0,
+          "H": 94.0,
+          "R": 58.0,
+          "HR": 15.0,
+          "RBI": 54.0,
+          "SB": 15.0,
+          "BB": 45.0,
+          "OBP": 0.296,
           "IP": 0.0,
           "ER": 0.0,
           "K": 0.0,
@@ -5038,16 +5038,16 @@
         "espn_player_id": 4684778,
         "stats": {
           "is_pitcher": false,
-          "games_post_trade": 0,
-          "PA": 0.0,
-          "AB": 0.0,
-          "H": 0.0,
-          "R": 0.0,
-          "HR": 0.0,
-          "RBI": 0.0,
-          "SB": 0.0,
-          "BB": 0.0,
-          "OBP": 0.0,
+          "games_post_trade": 193,
+          "PA": 463.0,
+          "AB": 432.0,
+          "H": 111.0,
+          "R": 63.0,
+          "HR": 16.0,
+          "RBI": 68.0,
+          "SB": 15.0,
+          "BB": 31.0,
+          "OBP": 0.307,
           "IP": 0.0,
           "ER": 0.0,
           "K": 0.0,
@@ -5090,8 +5090,8 @@
             "original_pick": "",
             "espn_player_id": 35241,
             "stats": {
-              "is_pitcher": false,
-              "games_post_trade": 0,
+              "is_pitcher": true,
+              "games_post_trade": 79,
               "PA": 0.0,
               "AB": 0.0,
               "H": 0.0,
@@ -5101,10 +5101,10 @@
               "SB": 0.0,
               "BB": 0.0,
               "OBP": 0.0,
-              "IP": 0.0,
-              "ER": 0.0,
-              "K": 0.0,
-              "QS": 0.0,
+              "IP": 89.3,
+              "ER": 43.0,
+              "K": 76.0,
+              "QS": 10.0,
               "SV": 0.0,
               "HD": 0.0
             }
@@ -5128,16 +5128,16 @@
             "espn_player_id": 38980,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "games_post_trade": 138,
+              "PA": 506.0,
+              "AB": 447.0,
+              "H": 120.0,
+              "R": 80.0,
+              "HR": 14.0,
+              "RBI": 52.0,
+              "SB": 8.0,
+              "BB": 59.0,
+              "OBP": 0.354,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -5169,16 +5169,16 @@
             "espn_player_id": 38980,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "games_post_trade": 138,
+              "PA": 506.0,
+              "AB": 447.0,
+              "H": 120.0,
+              "R": 80.0,
+              "HR": 14.0,
+              "RBI": 52.0,
+              "SB": 8.0,
+              "BB": 59.0,
+              "OBP": 0.354,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -5205,8 +5205,8 @@
             "original_pick": "",
             "espn_player_id": 35241,
             "stats": {
-              "is_pitcher": false,
-              "games_post_trade": 0,
+              "is_pitcher": true,
+              "games_post_trade": 79,
               "PA": 0.0,
               "AB": 0.0,
               "H": 0.0,
@@ -5216,10 +5216,10 @@
               "SB": 0.0,
               "BB": 0.0,
               "OBP": 0.0,
-              "IP": 0.0,
-              "ER": 0.0,
-              "K": 0.0,
-              "QS": 0.0,
+              "IP": 89.3,
+              "ER": 43.0,
+              "K": 76.0,
+              "QS": 10.0,
               "SV": 0.0,
               "HD": 0.0
             }
@@ -5244,8 +5244,8 @@
         "original_pick": "",
         "espn_player_id": 35241,
         "stats": {
-          "is_pitcher": false,
-          "games_post_trade": 0,
+          "is_pitcher": true,
+          "games_post_trade": 79,
           "PA": 0.0,
           "AB": 0.0,
           "H": 0.0,
@@ -5255,10 +5255,10 @@
           "SB": 0.0,
           "BB": 0.0,
           "OBP": 0.0,
-          "IP": 0.0,
-          "ER": 0.0,
-          "K": 0.0,
-          "QS": 0.0,
+          "IP": 89.3,
+          "ER": 43.0,
+          "K": 76.0,
+          "QS": 10.0,
           "SV": 0.0,
           "HD": 0.0
         }
@@ -5280,16 +5280,16 @@
         "espn_player_id": 38980,
         "stats": {
           "is_pitcher": false,
-          "games_post_trade": 0,
-          "PA": 0.0,
-          "AB": 0.0,
-          "H": 0.0,
-          "R": 0.0,
-          "HR": 0.0,
-          "RBI": 0.0,
-          "SB": 0.0,
-          "BB": 0.0,
-          "OBP": 0.0,
+          "games_post_trade": 138,
+          "PA": 506.0,
+          "AB": 447.0,
+          "H": 120.0,
+          "R": 80.0,
+          "HR": 14.0,
+          "RBI": 52.0,
+          "SB": 8.0,
+          "BB": 59.0,
+          "OBP": 0.354,
           "IP": 0.0,
           "ER": 0.0,
           "K": 0.0,
@@ -5332,8 +5332,8 @@
             "original_pick": "",
             "espn_player_id": 37515,
             "stats": {
-              "is_pitcher": false,
-              "games_post_trade": 0,
+              "is_pitcher": true,
+              "games_post_trade": 77,
               "PA": 0.0,
               "AB": 0.0,
               "H": 0.0,
@@ -5343,10 +5343,10 @@
               "SB": 0.0,
               "BB": 0.0,
               "OBP": 0.0,
-              "IP": 0.0,
-              "ER": 0.0,
-              "K": 0.0,
-              "QS": 0.0,
+              "IP": 21.7,
+              "ER": 6.0,
+              "K": 27.0,
+              "QS": 1.0,
               "SV": 0.0,
               "HD": 0.0
             }
@@ -5369,8 +5369,8 @@
             "original_pick": "",
             "espn_player_id": 32760,
             "stats": {
-              "is_pitcher": false,
-              "games_post_trade": 0,
+              "is_pitcher": true,
+              "games_post_trade": 106,
               "PA": 0.0,
               "AB": 0.0,
               "H": 0.0,
@@ -5380,11 +5380,11 @@
               "SB": 0.0,
               "BB": 0.0,
               "OBP": 0.0,
-              "IP": 0.0,
-              "ER": 0.0,
-              "K": 0.0,
+              "IP": 23.0,
+              "ER": 3.0,
+              "K": 34.0,
               "QS": 0.0,
-              "SV": 0.0,
+              "SV": 15.0,
               "HD": 0.0
             }
           },
@@ -5405,16 +5405,16 @@
             "espn_player_id": 41326,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "games_post_trade": 223,
+              "PA": 493.0,
+              "AB": 435.0,
+              "H": 117.0,
+              "R": 44.0,
+              "HR": 5.0,
+              "RBI": 46.0,
+              "SB": 19.0,
+              "BB": 58.0,
+              "OBP": 0.355,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -5445,8 +5445,8 @@
             "original_pick": "",
             "espn_player_id": 32760,
             "stats": {
-              "is_pitcher": false,
-              "games_post_trade": 0,
+              "is_pitcher": true,
+              "games_post_trade": 106,
               "PA": 0.0,
               "AB": 0.0,
               "H": 0.0,
@@ -5456,11 +5456,11 @@
               "SB": 0.0,
               "BB": 0.0,
               "OBP": 0.0,
-              "IP": 0.0,
-              "ER": 0.0,
-              "K": 0.0,
+              "IP": 23.0,
+              "ER": 3.0,
+              "K": 34.0,
               "QS": 0.0,
-              "SV": 0.0,
+              "SV": 15.0,
               "HD": 0.0
             }
           },
@@ -5481,16 +5481,16 @@
             "espn_player_id": 41326,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "games_post_trade": 223,
+              "PA": 493.0,
+              "AB": 435.0,
+              "H": 117.0,
+              "R": 44.0,
+              "HR": 5.0,
+              "RBI": 46.0,
+              "SB": 19.0,
+              "BB": 58.0,
+              "OBP": 0.355,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -5517,8 +5517,8 @@
             "original_pick": "",
             "espn_player_id": 37515,
             "stats": {
-              "is_pitcher": false,
-              "games_post_trade": 0,
+              "is_pitcher": true,
+              "games_post_trade": 77,
               "PA": 0.0,
               "AB": 0.0,
               "H": 0.0,
@@ -5528,10 +5528,10 @@
               "SB": 0.0,
               "BB": 0.0,
               "OBP": 0.0,
-              "IP": 0.0,
-              "ER": 0.0,
-              "K": 0.0,
-              "QS": 0.0,
+              "IP": 21.7,
+              "ER": 6.0,
+              "K": 27.0,
+              "QS": 1.0,
               "SV": 0.0,
               "HD": 0.0
             }
@@ -5556,8 +5556,8 @@
         "original_pick": "",
         "espn_player_id": 32760,
         "stats": {
-          "is_pitcher": false,
-          "games_post_trade": 0,
+          "is_pitcher": true,
+          "games_post_trade": 106,
           "PA": 0.0,
           "AB": 0.0,
           "H": 0.0,
@@ -5567,11 +5567,11 @@
           "SB": 0.0,
           "BB": 0.0,
           "OBP": 0.0,
-          "IP": 0.0,
-          "ER": 0.0,
-          "K": 0.0,
+          "IP": 23.0,
+          "ER": 3.0,
+          "K": 34.0,
           "QS": 0.0,
-          "SV": 0.0,
+          "SV": 15.0,
           "HD": 0.0
         }
       },
@@ -5592,16 +5592,16 @@
         "espn_player_id": 41326,
         "stats": {
           "is_pitcher": false,
-          "games_post_trade": 0,
-          "PA": 0.0,
-          "AB": 0.0,
-          "H": 0.0,
-          "R": 0.0,
-          "HR": 0.0,
-          "RBI": 0.0,
-          "SB": 0.0,
-          "BB": 0.0,
-          "OBP": 0.0,
+          "games_post_trade": 223,
+          "PA": 493.0,
+          "AB": 435.0,
+          "H": 117.0,
+          "R": 44.0,
+          "HR": 5.0,
+          "RBI": 46.0,
+          "SB": 19.0,
+          "BB": 58.0,
+          "OBP": 0.355,
           "IP": 0.0,
           "ER": 0.0,
           "K": 0.0,
@@ -5626,8 +5626,8 @@
         "original_pick": "",
         "espn_player_id": 37515,
         "stats": {
-          "is_pitcher": false,
-          "games_post_trade": 0,
+          "is_pitcher": true,
+          "games_post_trade": 77,
           "PA": 0.0,
           "AB": 0.0,
           "H": 0.0,
@@ -5637,10 +5637,10 @@
           "SB": 0.0,
           "BB": 0.0,
           "OBP": 0.0,
-          "IP": 0.0,
-          "ER": 0.0,
-          "K": 0.0,
-          "QS": 0.0,
+          "IP": 21.7,
+          "ER": 6.0,
+          "K": 27.0,
+          "QS": 1.0,
           "SV": 0.0,
           "HD": 0.0
         }
@@ -5716,8 +5716,8 @@
             "original_pick": "",
             "espn_player_id": 42359,
             "stats": {
-              "is_pitcher": false,
-              "games_post_trade": 0,
+              "is_pitcher": true,
+              "games_post_trade": 249,
               "PA": 0.0,
               "AB": 0.0,
               "H": 0.0,
@@ -5727,10 +5727,10 @@
               "SB": 0.0,
               "BB": 0.0,
               "OBP": 0.0,
-              "IP": 0.0,
-              "ER": 0.0,
-              "K": 0.0,
-              "QS": 0.0,
+              "IP": 207.0,
+              "ER": 67.0,
+              "K": 231.0,
+              "QS": 22.0,
               "SV": 0.0,
               "HD": 0.0
             }
@@ -5757,8 +5757,8 @@
             "original_pick": "",
             "espn_player_id": 42359,
             "stats": {
-              "is_pitcher": false,
-              "games_post_trade": 0,
+              "is_pitcher": true,
+              "games_post_trade": 249,
               "PA": 0.0,
               "AB": 0.0,
               "H": 0.0,
@@ -5768,10 +5768,10 @@
               "SB": 0.0,
               "BB": 0.0,
               "OBP": 0.0,
-              "IP": 0.0,
-              "ER": 0.0,
-              "K": 0.0,
-              "QS": 0.0,
+              "IP": 207.0,
+              "ER": 67.0,
+              "K": 231.0,
+              "QS": 22.0,
               "SV": 0.0,
               "HD": 0.0
             }
@@ -5868,8 +5868,8 @@
         "original_pick": "",
         "espn_player_id": 42359,
         "stats": {
-          "is_pitcher": false,
-          "games_post_trade": 0,
+          "is_pitcher": true,
+          "games_post_trade": 249,
           "PA": 0.0,
           "AB": 0.0,
           "H": 0.0,
@@ -5879,10 +5879,10 @@
           "SB": 0.0,
           "BB": 0.0,
           "OBP": 0.0,
-          "IP": 0.0,
-          "ER": 0.0,
-          "K": 0.0,
-          "QS": 0.0,
+          "IP": 207.0,
+          "ER": 67.0,
+          "K": 231.0,
+          "QS": 22.0,
           "SV": 0.0,
           "HD": 0.0
         }
@@ -5922,16 +5922,16 @@
             "espn_player_id": 39642,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "games_post_trade": 63,
+              "PA": 194.0,
+              "AB": 183.0,
+              "H": 35.0,
+              "R": 11.0,
+              "HR": 1.0,
+              "RBI": 10.0,
+              "SB": 4.0,
+              "BB": 11.0,
+              "OBP": 0.237,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -5959,16 +5959,16 @@
             "espn_player_id": 32691,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "games_post_trade": 221,
+              "PA": 429.0,
+              "AB": 384.0,
+              "H": 87.0,
+              "R": 57.0,
+              "HR": 20.0,
+              "RBI": 51.0,
+              "SB": 2.0,
+              "BB": 45.0,
+              "OBP": 0.308,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -6000,16 +6000,16 @@
             "espn_player_id": 32691,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "games_post_trade": 221,
+              "PA": 429.0,
+              "AB": 384.0,
+              "H": 87.0,
+              "R": 57.0,
+              "HR": 20.0,
+              "RBI": 51.0,
+              "SB": 2.0,
+              "BB": 45.0,
+              "OBP": 0.308,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -6037,16 +6037,16 @@
             "espn_player_id": 39642,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "games_post_trade": 63,
+              "PA": 194.0,
+              "AB": 183.0,
+              "H": 35.0,
+              "R": 11.0,
+              "HR": 1.0,
+              "RBI": 10.0,
+              "SB": 4.0,
+              "BB": 11.0,
+              "OBP": 0.237,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -6076,16 +6076,16 @@
         "espn_player_id": 39642,
         "stats": {
           "is_pitcher": false,
-          "games_post_trade": 0,
-          "PA": 0.0,
-          "AB": 0.0,
-          "H": 0.0,
-          "R": 0.0,
-          "HR": 0.0,
-          "RBI": 0.0,
-          "SB": 0.0,
-          "BB": 0.0,
-          "OBP": 0.0,
+          "games_post_trade": 63,
+          "PA": 194.0,
+          "AB": 183.0,
+          "H": 35.0,
+          "R": 11.0,
+          "HR": 1.0,
+          "RBI": 10.0,
+          "SB": 4.0,
+          "BB": 11.0,
+          "OBP": 0.237,
           "IP": 0.0,
           "ER": 0.0,
           "K": 0.0,
@@ -6111,16 +6111,16 @@
         "espn_player_id": 32691,
         "stats": {
           "is_pitcher": false,
-          "games_post_trade": 0,
-          "PA": 0.0,
-          "AB": 0.0,
-          "H": 0.0,
-          "R": 0.0,
-          "HR": 0.0,
-          "RBI": 0.0,
-          "SB": 0.0,
-          "BB": 0.0,
-          "OBP": 0.0,
+          "games_post_trade": 221,
+          "PA": 429.0,
+          "AB": 384.0,
+          "H": 87.0,
+          "R": 57.0,
+          "HR": 20.0,
+          "RBI": 51.0,
+          "SB": 2.0,
+          "BB": 45.0,
+          "OBP": 0.308,
           "IP": 0.0,
           "ER": 0.0,
           "K": 0.0,
@@ -6201,16 +6201,16 @@
             "espn_player_id": 5218285,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "games_post_trade": 249,
+              "PA": 332.0,
+              "AB": 312.0,
+              "H": 85.0,
+              "R": 43.0,
+              "HR": 6.0,
+              "RBI": 33.0,
+              "SB": 23.0,
+              "BB": 20.0,
+              "OBP": 0.316,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -6242,16 +6242,16 @@
             "espn_player_id": 5218285,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "games_post_trade": 249,
+              "PA": 332.0,
+              "AB": 312.0,
+              "H": 85.0,
+              "R": 43.0,
+              "HR": 6.0,
+              "RBI": 33.0,
+              "SB": 23.0,
+              "BB": 20.0,
+              "OBP": 0.316,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -6318,16 +6318,16 @@
         "espn_player_id": 5218285,
         "stats": {
           "is_pitcher": false,
-          "games_post_trade": 0,
-          "PA": 0.0,
-          "AB": 0.0,
-          "H": 0.0,
-          "R": 0.0,
-          "HR": 0.0,
-          "RBI": 0.0,
-          "SB": 0.0,
-          "BB": 0.0,
-          "OBP": 0.0,
+          "games_post_trade": 249,
+          "PA": 332.0,
+          "AB": 312.0,
+          "H": 85.0,
+          "R": 43.0,
+          "HR": 6.0,
+          "RBI": 33.0,
+          "SB": 23.0,
+          "BB": 20.0,
+          "OBP": 0.316,
           "IP": 0.0,
           "ER": 0.0,
           "K": 0.0,
@@ -6406,16 +6406,16 @@
             "espn_player_id": 31097,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "games_post_trade": 249,
+              "PA": 665.0,
+              "AB": 589.0,
+              "H": 128.0,
+              "R": 82.0,
+              "HR": 30.0,
+              "RBI": 91.0,
+              "SB": 5.0,
+              "BB": 76.0,
+              "OBP": 0.307,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -6521,16 +6521,16 @@
             "espn_player_id": 31097,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "games_post_trade": 249,
+              "PA": 665.0,
+              "AB": 589.0,
+              "H": 128.0,
+              "R": 82.0,
+              "HR": 30.0,
+              "RBI": 91.0,
+              "SB": 5.0,
+              "BB": 76.0,
+              "OBP": 0.307,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -6560,16 +6560,16 @@
         "espn_player_id": 31097,
         "stats": {
           "is_pitcher": false,
-          "games_post_trade": 0,
-          "PA": 0.0,
-          "AB": 0.0,
-          "H": 0.0,
-          "R": 0.0,
-          "HR": 0.0,
-          "RBI": 0.0,
-          "SB": 0.0,
-          "BB": 0.0,
-          "OBP": 0.0,
+          "games_post_trade": 249,
+          "PA": 665.0,
+          "AB": 589.0,
+          "H": 128.0,
+          "R": 82.0,
+          "HR": 30.0,
+          "RBI": 91.0,
+          "SB": 5.0,
+          "BB": 76.0,
+          "OBP": 0.307,
           "IP": 0.0,
           "ER": 0.0,
           "K": 0.0,
@@ -6648,16 +6648,16 @@
             "espn_player_id": 42507,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "games_post_trade": 61,
+              "PA": 236.0,
+              "AB": 221.0,
+              "H": 50.0,
+              "R": 27.0,
+              "HR": 11.0,
+              "RBI": 25.0,
+              "SB": 6.0,
+              "BB": 15.0,
+              "OBP": 0.275,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -6684,8 +6684,8 @@
             "original_pick": "",
             "espn_player_id": 41054,
             "stats": {
-              "is_pitcher": false,
-              "games_post_trade": 0,
+              "is_pitcher": true,
+              "games_post_trade": 93,
               "PA": 0.0,
               "AB": 0.0,
               "H": 0.0,
@@ -6695,10 +6695,10 @@
               "SB": 0.0,
               "BB": 0.0,
               "OBP": 0.0,
-              "IP": 0.0,
-              "ER": 0.0,
-              "K": 0.0,
-              "QS": 0.0,
+              "IP": 35.3,
+              "ER": 19.0,
+              "K": 45.0,
+              "QS": 3.0,
               "SV": 0.0,
               "HD": 0.0
             }
@@ -6725,8 +6725,8 @@
             "original_pick": "",
             "espn_player_id": 41054,
             "stats": {
-              "is_pitcher": false,
-              "games_post_trade": 0,
+              "is_pitcher": true,
+              "games_post_trade": 93,
               "PA": 0.0,
               "AB": 0.0,
               "H": 0.0,
@@ -6736,10 +6736,10 @@
               "SB": 0.0,
               "BB": 0.0,
               "OBP": 0.0,
-              "IP": 0.0,
-              "ER": 0.0,
-              "K": 0.0,
-              "QS": 0.0,
+              "IP": 35.3,
+              "ER": 19.0,
+              "K": 45.0,
+              "QS": 3.0,
               "SV": 0.0,
               "HD": 0.0
             }
@@ -6763,16 +6763,16 @@
             "espn_player_id": 42507,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "games_post_trade": 61,
+              "PA": 236.0,
+              "AB": 221.0,
+              "H": 50.0,
+              "R": 27.0,
+              "HR": 11.0,
+              "RBI": 25.0,
+              "SB": 6.0,
+              "BB": 15.0,
+              "OBP": 0.275,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -6802,16 +6802,16 @@
         "espn_player_id": 42507,
         "stats": {
           "is_pitcher": false,
-          "games_post_trade": 0,
-          "PA": 0.0,
-          "AB": 0.0,
-          "H": 0.0,
-          "R": 0.0,
-          "HR": 0.0,
-          "RBI": 0.0,
-          "SB": 0.0,
-          "BB": 0.0,
-          "OBP": 0.0,
+          "games_post_trade": 61,
+          "PA": 236.0,
+          "AB": 221.0,
+          "H": 50.0,
+          "R": 27.0,
+          "HR": 11.0,
+          "RBI": 25.0,
+          "SB": 6.0,
+          "BB": 15.0,
+          "OBP": 0.275,
           "IP": 0.0,
           "ER": 0.0,
           "K": 0.0,
@@ -6836,8 +6836,8 @@
         "original_pick": "",
         "espn_player_id": 41054,
         "stats": {
-          "is_pitcher": false,
-          "games_post_trade": 0,
+          "is_pitcher": true,
+          "games_post_trade": 93,
           "PA": 0.0,
           "AB": 0.0,
           "H": 0.0,
@@ -6847,10 +6847,10 @@
           "SB": 0.0,
           "BB": 0.0,
           "OBP": 0.0,
-          "IP": 0.0,
-          "ER": 0.0,
-          "K": 0.0,
-          "QS": 0.0,
+          "IP": 35.3,
+          "ER": 19.0,
+          "K": 45.0,
+          "QS": 3.0,
           "SV": 0.0,
           "HD": 0.0
         }
@@ -6889,8 +6889,8 @@
             "original_pick": "",
             "espn_player_id": 41216,
             "stats": {
-              "is_pitcher": false,
-              "games_post_trade": 0,
+              "is_pitcher": true,
+              "games_post_trade": 174,
               "PA": 0.0,
               "AB": 0.0,
               "H": 0.0,
@@ -6900,10 +6900,10 @@
               "SB": 0.0,
               "BB": 0.0,
               "OBP": 0.0,
-              "IP": 0.0,
-              "ER": 0.0,
-              "K": 0.0,
-              "QS": 0.0,
+              "IP": 160.7,
+              "ER": 77.0,
+              "K": 134.0,
+              "QS": 17.0,
               "SV": 0.0,
               "HD": 0.0
             }
@@ -6926,8 +6926,8 @@
             "original_pick": "",
             "espn_player_id": 41221,
             "stats": {
-              "is_pitcher": false,
-              "games_post_trade": 0,
+              "is_pitcher": true,
+              "games_post_trade": 249,
               "PA": 0.0,
               "AB": 0.0,
               "H": 0.0,
@@ -6937,10 +6937,10 @@
               "SB": 0.0,
               "BB": 0.0,
               "OBP": 0.0,
-              "IP": 0.0,
-              "ER": 0.0,
-              "K": 0.0,
-              "QS": 0.0,
+              "IP": 186.0,
+              "ER": 77.0,
+              "K": 205.0,
+              "QS": 14.0,
               "SV": 0.0,
               "HD": 0.0
             }
@@ -6967,8 +6967,8 @@
             "original_pick": "",
             "espn_player_id": 41221,
             "stats": {
-              "is_pitcher": false,
-              "games_post_trade": 0,
+              "is_pitcher": true,
+              "games_post_trade": 249,
               "PA": 0.0,
               "AB": 0.0,
               "H": 0.0,
@@ -6978,10 +6978,10 @@
               "SB": 0.0,
               "BB": 0.0,
               "OBP": 0.0,
-              "IP": 0.0,
-              "ER": 0.0,
-              "K": 0.0,
-              "QS": 0.0,
+              "IP": 186.0,
+              "ER": 77.0,
+              "K": 205.0,
+              "QS": 14.0,
               "SV": 0.0,
               "HD": 0.0
             }
@@ -7004,8 +7004,8 @@
             "original_pick": "",
             "espn_player_id": 41216,
             "stats": {
-              "is_pitcher": false,
-              "games_post_trade": 0,
+              "is_pitcher": true,
+              "games_post_trade": 174,
               "PA": 0.0,
               "AB": 0.0,
               "H": 0.0,
@@ -7015,10 +7015,10 @@
               "SB": 0.0,
               "BB": 0.0,
               "OBP": 0.0,
-              "IP": 0.0,
-              "ER": 0.0,
-              "K": 0.0,
-              "QS": 0.0,
+              "IP": 160.7,
+              "ER": 77.0,
+              "K": 134.0,
+              "QS": 17.0,
               "SV": 0.0,
               "HD": 0.0
             }
@@ -7043,8 +7043,8 @@
         "original_pick": "",
         "espn_player_id": 41221,
         "stats": {
-          "is_pitcher": false,
-          "games_post_trade": 0,
+          "is_pitcher": true,
+          "games_post_trade": 249,
           "PA": 0.0,
           "AB": 0.0,
           "H": 0.0,
@@ -7054,10 +7054,10 @@
           "SB": 0.0,
           "BB": 0.0,
           "OBP": 0.0,
-          "IP": 0.0,
-          "ER": 0.0,
-          "K": 0.0,
-          "QS": 0.0,
+          "IP": 186.0,
+          "ER": 77.0,
+          "K": 205.0,
+          "QS": 14.0,
           "SV": 0.0,
           "HD": 0.0
         }
@@ -7078,8 +7078,8 @@
         "original_pick": "",
         "espn_player_id": 41216,
         "stats": {
-          "is_pitcher": false,
-          "games_post_trade": 0,
+          "is_pitcher": true,
+          "games_post_trade": 174,
           "PA": 0.0,
           "AB": 0.0,
           "H": 0.0,
@@ -7089,10 +7089,10 @@
           "SB": 0.0,
           "BB": 0.0,
           "OBP": 0.0,
-          "IP": 0.0,
-          "ER": 0.0,
-          "K": 0.0,
-          "QS": 0.0,
+          "IP": 160.7,
+          "ER": 77.0,
+          "K": 134.0,
+          "QS": 17.0,
           "SV": 0.0,
           "HD": 0.0
         }
@@ -7132,8 +7132,8 @@
             "original_pick": "",
             "espn_player_id": 4629089,
             "stats": {
-              "is_pitcher": false,
-              "games_post_trade": 0,
+              "is_pitcher": true,
+              "games_post_trade": 249,
               "PA": 0.0,
               "AB": 0.0,
               "H": 0.0,
@@ -7143,10 +7143,10 @@
               "SB": 0.0,
               "BB": 0.0,
               "OBP": 0.0,
-              "IP": 0.0,
-              "ER": 0.0,
-              "K": 0.0,
-              "QS": 0.0,
+              "IP": 173.0,
+              "ER": 77.0,
+              "K": 175.0,
+              "QS": 16.0,
               "SV": 0.0,
               "HD": 0.0
             }
@@ -7173,8 +7173,8 @@
             "original_pick": "",
             "espn_player_id": 4629089,
             "stats": {
-              "is_pitcher": false,
-              "games_post_trade": 0,
+              "is_pitcher": true,
+              "games_post_trade": 249,
               "PA": 0.0,
               "AB": 0.0,
               "H": 0.0,
@@ -7184,10 +7184,10 @@
               "SB": 0.0,
               "BB": 0.0,
               "OBP": 0.0,
-              "IP": 0.0,
-              "ER": 0.0,
-              "K": 0.0,
-              "QS": 0.0,
+              "IP": 173.0,
+              "ER": 77.0,
+              "K": 175.0,
+              "QS": 16.0,
               "SV": 0.0,
               "HD": 0.0
             }
@@ -7213,8 +7213,8 @@
         "original_pick": "",
         "espn_player_id": 4629089,
         "stats": {
-          "is_pitcher": false,
-          "games_post_trade": 0,
+          "is_pitcher": true,
+          "games_post_trade": 249,
           "PA": 0.0,
           "AB": 0.0,
           "H": 0.0,
@@ -7224,10 +7224,10 @@
           "SB": 0.0,
           "BB": 0.0,
           "OBP": 0.0,
-          "IP": 0.0,
-          "ER": 0.0,
-          "K": 0.0,
-          "QS": 0.0,
+          "IP": 173.0,
+          "ER": 77.0,
+          "K": 175.0,
+          "QS": 16.0,
           "SV": 0.0,
           "HD": 0.0
         }
@@ -7267,16 +7267,16 @@
             "espn_player_id": 36018,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "games_post_trade": 249,
+              "PA": 676.0,
+              "AB": 567.0,
+              "H": 179.0,
+              "R": 105.0,
+              "HR": 42.0,
+              "RBI": 106.0,
+              "SB": 1.0,
+              "BB": 109.0,
+              "OBP": 0.426,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -7304,16 +7304,16 @@
             "espn_player_id": 33710,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "games_post_trade": 249,
+              "PA": 693.0,
+              "AB": 645.0,
+              "H": 156.0,
+              "R": 101.0,
+              "HR": 19.0,
+              "RBI": 58.0,
+              "SB": 21.0,
+              "BB": 48.0,
+              "OBP": 0.294,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -7345,16 +7345,16 @@
             "espn_player_id": 33710,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "games_post_trade": 249,
+              "PA": 693.0,
+              "AB": 645.0,
+              "H": 156.0,
+              "R": 101.0,
+              "HR": 19.0,
+              "RBI": 58.0,
+              "SB": 21.0,
+              "BB": 48.0,
+              "OBP": 0.294,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -7382,16 +7382,16 @@
             "espn_player_id": 36018,
             "stats": {
               "is_pitcher": false,
-              "games_post_trade": 0,
-              "PA": 0.0,
-              "AB": 0.0,
-              "H": 0.0,
-              "R": 0.0,
-              "HR": 0.0,
-              "RBI": 0.0,
-              "SB": 0.0,
-              "BB": 0.0,
-              "OBP": 0.0,
+              "games_post_trade": 249,
+              "PA": 676.0,
+              "AB": 567.0,
+              "H": 179.0,
+              "R": 105.0,
+              "HR": 42.0,
+              "RBI": 106.0,
+              "SB": 1.0,
+              "BB": 109.0,
+              "OBP": 0.426,
               "IP": 0.0,
               "ER": 0.0,
               "K": 0.0,
@@ -7421,16 +7421,16 @@
         "espn_player_id": 36018,
         "stats": {
           "is_pitcher": false,
-          "games_post_trade": 0,
-          "PA": 0.0,
-          "AB": 0.0,
-          "H": 0.0,
-          "R": 0.0,
-          "HR": 0.0,
-          "RBI": 0.0,
-          "SB": 0.0,
-          "BB": 0.0,
-          "OBP": 0.0,
+          "games_post_trade": 249,
+          "PA": 676.0,
+          "AB": 567.0,
+          "H": 179.0,
+          "R": 105.0,
+          "HR": 42.0,
+          "RBI": 106.0,
+          "SB": 1.0,
+          "BB": 109.0,
+          "OBP": 0.426,
           "IP": 0.0,
           "ER": 0.0,
           "K": 0.0,
@@ -7456,16 +7456,16 @@
         "espn_player_id": 33710,
         "stats": {
           "is_pitcher": false,
-          "games_post_trade": 0,
-          "PA": 0.0,
-          "AB": 0.0,
-          "H": 0.0,
-          "R": 0.0,
-          "HR": 0.0,
-          "RBI": 0.0,
-          "SB": 0.0,
-          "BB": 0.0,
-          "OBP": 0.0,
+          "games_post_trade": 249,
+          "PA": 693.0,
+          "AB": 645.0,
+          "H": 156.0,
+          "R": 101.0,
+          "HR": 19.0,
+          "RBI": 58.0,
+          "SB": 21.0,
+          "BB": 48.0,
+          "OBP": 0.294,
           "IP": 0.0,
           "ER": 0.0,
           "K": 0.0,
@@ -7506,7 +7506,14 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 4666100
+            "espn_player_id": 4666100,
+            "stats": {
+              "R": 0,
+              "HR": 0,
+              "RBI": 0,
+              "SB": 0,
+              "OBP": 0.0
+            }
           },
           {
             "season_year": 2025,
@@ -7522,7 +7529,14 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 42470
+            "espn_player_id": 42470,
+            "stats": {
+              "R": 6,
+              "HR": 3,
+              "RBI": 7,
+              "SB": 4,
+              "OBP": 0.357
+            }
           }
         ],
         "received": [
@@ -7540,7 +7554,15 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 4629089
+            "espn_player_id": 4629089,
+            "stats": {
+              "IP": 22.0,
+              "K": 32,
+              "QS": 2,
+              "SV": 0,
+              "HD": 0,
+              "ERA": 2.86
+            }
           },
           {
             "season_year": 2025,
@@ -7556,7 +7578,14 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 41326
+            "espn_player_id": 41326,
+            "stats": {
+              "R": 5,
+              "HR": 1,
+              "RBI": 5,
+              "SB": 0,
+              "OBP": 0.297
+            }
           }
         ]
       },
@@ -7578,7 +7607,15 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 4629089
+            "espn_player_id": 4629089,
+            "stats": {
+              "IP": 22.0,
+              "K": 32,
+              "QS": 2,
+              "SV": 0,
+              "HD": 0,
+              "ERA": 2.86
+            }
           },
           {
             "season_year": 2025,
@@ -7594,7 +7631,14 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 41326
+            "espn_player_id": 41326,
+            "stats": {
+              "R": 5,
+              "HR": 1,
+              "RBI": 5,
+              "SB": 0,
+              "OBP": 0.297
+            }
           }
         ],
         "received": [
@@ -7612,7 +7656,14 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 4666100
+            "espn_player_id": 4666100,
+            "stats": {
+              "R": 0,
+              "HR": 0,
+              "RBI": 0,
+              "SB": 0,
+              "OBP": 0.0
+            }
           },
           {
             "season_year": 2025,
@@ -7628,7 +7679,14 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 42470
+            "espn_player_id": 42470,
+            "stats": {
+              "R": 6,
+              "HR": 3,
+              "RBI": 7,
+              "SB": 4,
+              "OBP": 0.357
+            }
           }
         ]
       }
@@ -7648,7 +7706,15 @@
         "round_number": null,
         "budget_amount": 0.0,
         "original_pick": "",
-        "espn_player_id": 4629089
+        "espn_player_id": 4629089,
+        "stats": {
+          "IP": 22.0,
+          "K": 32,
+          "QS": 2,
+          "SV": 0,
+          "HD": 0,
+          "ERA": 2.86
+        }
       },
       {
         "season_year": 2025,
@@ -7664,7 +7730,14 @@
         "round_number": null,
         "budget_amount": 0.0,
         "original_pick": "",
-        "espn_player_id": 41326
+        "espn_player_id": 41326,
+        "stats": {
+          "R": 5,
+          "HR": 1,
+          "RBI": 5,
+          "SB": 0,
+          "OBP": 0.297
+        }
       },
       {
         "season_year": 2025,
@@ -7680,7 +7753,14 @@
         "round_number": null,
         "budget_amount": 0.0,
         "original_pick": "",
-        "espn_player_id": 4666100
+        "espn_player_id": 4666100,
+        "stats": {
+          "R": 0,
+          "HR": 0,
+          "RBI": 0,
+          "SB": 0,
+          "OBP": 0.0
+        }
       },
       {
         "season_year": 2025,
@@ -7696,7 +7776,14 @@
         "round_number": null,
         "budget_amount": 0.0,
         "original_pick": "",
-        "espn_player_id": 42470
+        "espn_player_id": 42470,
+        "stats": {
+          "R": 6,
+          "HR": 3,
+          "RBI": 7,
+          "SB": 4,
+          "OBP": 0.357
+        }
       }
     ]
   },
@@ -7730,7 +7817,14 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 33912
+            "espn_player_id": 33912,
+            "stats": {
+              "R": 13,
+              "HR": 3,
+              "RBI": 15,
+              "SB": 2,
+              "OBP": 0.336
+            }
           }
         ],
         "received": [
@@ -7748,7 +7842,15 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 5134630
+            "espn_player_id": 5134630,
+            "stats": {
+              "IP": 15.7,
+              "K": 16,
+              "QS": 0,
+              "SV": 0,
+              "HD": 0,
+              "ERA": 8.03
+            }
           }
         ]
       },
@@ -7770,7 +7872,15 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 5134630
+            "espn_player_id": 5134630,
+            "stats": {
+              "IP": 15.7,
+              "K": 16,
+              "QS": 0,
+              "SV": 0,
+              "HD": 0,
+              "ERA": 8.03
+            }
           }
         ],
         "received": [
@@ -7788,7 +7898,14 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 33912
+            "espn_player_id": 33912,
+            "stats": {
+              "R": 13,
+              "HR": 3,
+              "RBI": 15,
+              "SB": 2,
+              "OBP": 0.336
+            }
           }
         ]
       }
@@ -7808,7 +7925,14 @@
         "round_number": null,
         "budget_amount": 0.0,
         "original_pick": "",
-        "espn_player_id": 33912
+        "espn_player_id": 33912,
+        "stats": {
+          "R": 13,
+          "HR": 3,
+          "RBI": 15,
+          "SB": 2,
+          "OBP": 0.336
+        }
       },
       {
         "season_year": 2025,
@@ -7824,7 +7948,15 @@
         "round_number": null,
         "budget_amount": 0.0,
         "original_pick": "",
-        "espn_player_id": 5134630
+        "espn_player_id": 5134630,
+        "stats": {
+          "IP": 15.7,
+          "K": 16,
+          "QS": 0,
+          "SV": 0,
+          "HD": 0,
+          "ERA": 8.03
+        }
       }
     ]
   },
@@ -7858,7 +7990,15 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 41337
+            "espn_player_id": 41337,
+            "stats": {
+              "IP": 11.7,
+              "K": 14,
+              "QS": 0,
+              "SV": 1,
+              "HD": 0,
+              "ERA": 3.85
+            }
           },
           {
             "season_year": 2025,
@@ -7874,7 +8014,14 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 31283
+            "espn_player_id": 31283,
+            "stats": {
+              "R": 16,
+              "HR": 3,
+              "RBI": 16,
+              "SB": 1,
+              "OBP": 0.333
+            }
           }
         ],
         "received": [
@@ -7892,7 +8039,15 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 41109
+            "espn_player_id": 41109,
+            "stats": {
+              "IP": 15.0,
+              "K": 22,
+              "QS": 0,
+              "SV": 10,
+              "HD": 0,
+              "ERA": 3.0
+            }
           },
           {
             "season_year": 2025,
@@ -7908,7 +8063,14 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 34886
+            "espn_player_id": 34886,
+            "stats": {
+              "R": 15,
+              "HR": 2,
+              "RBI": 10,
+              "SB": 0,
+              "OBP": 0.289
+            }
           }
         ]
       },
@@ -7930,7 +8092,15 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 41109
+            "espn_player_id": 41109,
+            "stats": {
+              "IP": 15.0,
+              "K": 22,
+              "QS": 0,
+              "SV": 10,
+              "HD": 0,
+              "ERA": 3.0
+            }
           },
           {
             "season_year": 2025,
@@ -7946,7 +8116,14 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 34886
+            "espn_player_id": 34886,
+            "stats": {
+              "R": 15,
+              "HR": 2,
+              "RBI": 10,
+              "SB": 0,
+              "OBP": 0.289
+            }
           }
         ],
         "received": [
@@ -7964,7 +8141,15 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 41337
+            "espn_player_id": 41337,
+            "stats": {
+              "IP": 11.7,
+              "K": 14,
+              "QS": 0,
+              "SV": 1,
+              "HD": 0,
+              "ERA": 3.85
+            }
           },
           {
             "season_year": 2025,
@@ -7980,7 +8165,14 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 31283
+            "espn_player_id": 31283,
+            "stats": {
+              "R": 16,
+              "HR": 3,
+              "RBI": 16,
+              "SB": 1,
+              "OBP": 0.333
+            }
           }
         ]
       }
@@ -8000,7 +8192,15 @@
         "round_number": null,
         "budget_amount": 0.0,
         "original_pick": "",
-        "espn_player_id": 41109
+        "espn_player_id": 41109,
+        "stats": {
+          "IP": 15.0,
+          "K": 22,
+          "QS": 0,
+          "SV": 10,
+          "HD": 0,
+          "ERA": 3.0
+        }
       },
       {
         "season_year": 2025,
@@ -8016,7 +8216,14 @@
         "round_number": null,
         "budget_amount": 0.0,
         "original_pick": "",
-        "espn_player_id": 34886
+        "espn_player_id": 34886,
+        "stats": {
+          "R": 15,
+          "HR": 2,
+          "RBI": 10,
+          "SB": 0,
+          "OBP": 0.289
+        }
       },
       {
         "season_year": 2025,
@@ -8032,7 +8239,15 @@
         "round_number": null,
         "budget_amount": 0.0,
         "original_pick": "",
-        "espn_player_id": 41337
+        "espn_player_id": 41337,
+        "stats": {
+          "IP": 11.7,
+          "K": 14,
+          "QS": 0,
+          "SV": 1,
+          "HD": 0,
+          "ERA": 3.85
+        }
       },
       {
         "season_year": 2025,
@@ -8048,7 +8263,14 @@
         "round_number": null,
         "budget_amount": 0.0,
         "original_pick": "",
-        "espn_player_id": 31283
+        "espn_player_id": 31283,
+        "stats": {
+          "R": 16,
+          "HR": 3,
+          "RBI": 16,
+          "SB": 1,
+          "OBP": 0.333
+        }
       }
     ]
   },
@@ -8082,7 +8304,14 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 32767
+            "espn_player_id": 32767,
+            "stats": {
+              "R": 25,
+              "HR": 10,
+              "RBI": 20,
+              "SB": 0,
+              "OBP": 0.344
+            }
           }
         ],
         "received": [
@@ -8100,7 +8329,15 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 39825
+            "espn_player_id": 39825,
+            "stats": {
+              "IP": 13.0,
+              "K": 19,
+              "QS": 1,
+              "SV": 0,
+              "HD": 0,
+              "ERA": 2.77
+            }
           }
         ]
       },
@@ -8122,7 +8359,15 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 39825
+            "espn_player_id": 39825,
+            "stats": {
+              "IP": 13.0,
+              "K": 19,
+              "QS": 1,
+              "SV": 0,
+              "HD": 0,
+              "ERA": 2.77
+            }
           }
         ],
         "received": [
@@ -8140,7 +8385,14 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 32767
+            "espn_player_id": 32767,
+            "stats": {
+              "R": 25,
+              "HR": 10,
+              "RBI": 20,
+              "SB": 0,
+              "OBP": 0.344
+            }
           }
         ]
       }
@@ -8160,7 +8412,15 @@
         "round_number": null,
         "budget_amount": 0.0,
         "original_pick": "",
-        "espn_player_id": 39825
+        "espn_player_id": 39825,
+        "stats": {
+          "IP": 13.0,
+          "K": 19,
+          "QS": 1,
+          "SV": 0,
+          "HD": 0,
+          "ERA": 2.77
+        }
       },
       {
         "season_year": 2025,
@@ -8176,7 +8436,14 @@
         "round_number": null,
         "budget_amount": 0.0,
         "original_pick": "",
-        "espn_player_id": 32767
+        "espn_player_id": 32767,
+        "stats": {
+          "R": 25,
+          "HR": 10,
+          "RBI": 20,
+          "SB": 0,
+          "OBP": 0.344
+        }
       }
     ]
   },
@@ -8210,7 +8477,15 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 36581
+            "espn_player_id": 36581,
+            "stats": {
+              "IP": 34.7,
+              "K": 34,
+              "QS": 3,
+              "SV": 0,
+              "HD": 0,
+              "ERA": 5.19
+            }
           }
         ],
         "received": [
@@ -8228,7 +8503,14 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 41292
+            "espn_player_id": 41292,
+            "stats": {
+              "R": 33,
+              "HR": 19,
+              "RBI": 41,
+              "SB": 3,
+              "OBP": 0.358
+            }
           }
         ]
       },
@@ -8250,7 +8532,14 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 41292
+            "espn_player_id": 41292,
+            "stats": {
+              "R": 33,
+              "HR": 19,
+              "RBI": 41,
+              "SB": 3,
+              "OBP": 0.358
+            }
           }
         ],
         "received": [
@@ -8268,7 +8557,15 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 36581
+            "espn_player_id": 36581,
+            "stats": {
+              "IP": 34.7,
+              "K": 34,
+              "QS": 3,
+              "SV": 0,
+              "HD": 0,
+              "ERA": 5.19
+            }
           }
         ]
       }
@@ -8288,7 +8585,14 @@
         "round_number": null,
         "budget_amount": 0.0,
         "original_pick": "",
-        "espn_player_id": 41292
+        "espn_player_id": 41292,
+        "stats": {
+          "R": 33,
+          "HR": 19,
+          "RBI": 41,
+          "SB": 3,
+          "OBP": 0.358
+        }
       },
       {
         "season_year": 2025,
@@ -8304,7 +8608,15 @@
         "round_number": null,
         "budget_amount": 0.0,
         "original_pick": "",
-        "espn_player_id": 36581
+        "espn_player_id": 36581,
+        "stats": {
+          "IP": 34.7,
+          "K": 34,
+          "QS": 3,
+          "SV": 0,
+          "HD": 0,
+          "ERA": 5.19
+        }
       }
     ]
   },
@@ -12016,7 +12328,14 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 4307825
+            "espn_player_id": 4307825,
+            "stats": {
+              "R": 0,
+              "HR": 0,
+              "RBI": 0,
+              "SB": 0,
+              "OBP": 0.0
+            }
           }
         ],
         "received": [
@@ -12034,7 +12353,15 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 42406
+            "espn_player_id": 42406,
+            "stats": {
+              "IP": 35.3,
+              "K": 37,
+              "QS": 4,
+              "SV": 0,
+              "HD": 0,
+              "ERA": 2.55
+            }
           }
         ]
       },
@@ -12056,7 +12383,15 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 42406
+            "espn_player_id": 42406,
+            "stats": {
+              "IP": 35.3,
+              "K": 37,
+              "QS": 4,
+              "SV": 0,
+              "HD": 0,
+              "ERA": 2.55
+            }
           }
         ],
         "received": [
@@ -12074,7 +12409,14 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 4307825
+            "espn_player_id": 4307825,
+            "stats": {
+              "R": 0,
+              "HR": 0,
+              "RBI": 0,
+              "SB": 0,
+              "OBP": 0.0
+            }
           }
         ]
       }
@@ -12094,7 +12436,15 @@
         "round_number": null,
         "budget_amount": 0.0,
         "original_pick": "",
-        "espn_player_id": 42406
+        "espn_player_id": 42406,
+        "stats": {
+          "IP": 35.3,
+          "K": 37,
+          "QS": 4,
+          "SV": 0,
+          "HD": 0,
+          "ERA": 2.55
+        }
       },
       {
         "season_year": 2024,
@@ -12110,7 +12460,14 @@
         "round_number": null,
         "budget_amount": 0.0,
         "original_pick": "",
-        "espn_player_id": 4307825
+        "espn_player_id": 4307825,
+        "stats": {
+          "R": 0,
+          "HR": 0,
+          "RBI": 0,
+          "SB": 0,
+          "OBP": 0.0
+        }
       }
     ]
   },
@@ -13326,7 +13683,14 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 36488
+            "espn_player_id": 36488,
+            "stats": {
+              "R": 33,
+              "HR": 11,
+              "RBI": 24,
+              "SB": 10,
+              "OBP": 0.295
+            }
           }
         ],
         "received": [
@@ -13344,7 +13708,14 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 42470
+            "espn_player_id": 42470,
+            "stats": {
+              "R": 11,
+              "HR": 1,
+              "RBI": 10,
+              "SB": 0,
+              "OBP": 0.258
+            }
           }
         ]
       },
@@ -13366,7 +13737,14 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 42470
+            "espn_player_id": 42470,
+            "stats": {
+              "R": 11,
+              "HR": 1,
+              "RBI": 10,
+              "SB": 0,
+              "OBP": 0.258
+            }
           }
         ],
         "received": [
@@ -13384,7 +13762,14 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 36488
+            "espn_player_id": 36488,
+            "stats": {
+              "R": 33,
+              "HR": 11,
+              "RBI": 24,
+              "SB": 10,
+              "OBP": 0.295
+            }
           }
         ]
       }
@@ -13404,7 +13789,14 @@
         "round_number": null,
         "budget_amount": 0.0,
         "original_pick": "",
-        "espn_player_id": 42470
+        "espn_player_id": 42470,
+        "stats": {
+          "R": 11,
+          "HR": 1,
+          "RBI": 10,
+          "SB": 0,
+          "OBP": 0.258
+        }
       },
       {
         "season_year": 2024,
@@ -13420,7 +13812,14 @@
         "round_number": null,
         "budget_amount": 0.0,
         "original_pick": "",
-        "espn_player_id": 36488
+        "espn_player_id": 36488,
+        "stats": {
+          "R": 33,
+          "HR": 11,
+          "RBI": 24,
+          "SB": 10,
+          "OBP": 0.295
+        }
       }
     ]
   },
@@ -16088,7 +16487,14 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 42470
+            "espn_player_id": 42470,
+            "stats": {
+              "R": 2,
+              "HR": 0,
+              "RBI": 1,
+              "SB": 0,
+              "OBP": 0.444
+            }
           }
         ]
       },
@@ -16110,7 +16516,14 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 42470
+            "espn_player_id": 42470,
+            "stats": {
+              "R": 2,
+              "HR": 0,
+              "RBI": 1,
+              "SB": 0,
+              "OBP": 0.444
+            }
           }
         ],
         "received": [
@@ -16148,7 +16561,14 @@
         "round_number": null,
         "budget_amount": 0.0,
         "original_pick": "",
-        "espn_player_id": 42470
+        "espn_player_id": 42470,
+        "stats": {
+          "R": 2,
+          "HR": 0,
+          "RBI": 1,
+          "SB": 0,
+          "OBP": 0.444
+        }
       },
       {
         "season_year": 2023,
@@ -16198,7 +16618,15 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 33709
+            "espn_player_id": 33709,
+            "stats": {
+              "IP": 86.3,
+              "K": 100,
+              "QS": 6,
+              "SV": 0,
+              "HD": 0,
+              "ERA": 4.48
+            }
           },
           {
             "season_year": 2023,
@@ -16214,7 +16642,15 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 31174
+            "espn_player_id": 31174,
+            "stats": {
+              "IP": 52.3,
+              "K": 42,
+              "QS": 5,
+              "SV": 0,
+              "HD": 0,
+              "ERA": 2.58
+            }
           },
           {
             "season_year": 2023,
@@ -16230,7 +16666,14 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 33710
+            "espn_player_id": 33710,
+            "stats": {
+              "R": 38,
+              "HR": 8,
+              "RBI": 28,
+              "SB": 9,
+              "OBP": 0.29
+            }
           }
         ],
         "received": [
@@ -16248,7 +16691,14 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 39712
+            "espn_player_id": 39712,
+            "stats": {
+              "R": 0,
+              "HR": 0,
+              "RBI": 0,
+              "SB": 0,
+              "OBP": 0.0
+            }
           },
           {
             "season_year": 2023,
@@ -16264,7 +16714,15 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 39878
+            "espn_player_id": 39878,
+            "stats": {
+              "IP": 73.7,
+              "K": 77,
+              "QS": 8,
+              "SV": 0,
+              "HD": 0,
+              "ERA": 3.91
+            }
           }
         ]
       },
@@ -16286,7 +16744,14 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 39712
+            "espn_player_id": 39712,
+            "stats": {
+              "R": 0,
+              "HR": 0,
+              "RBI": 0,
+              "SB": 0,
+              "OBP": 0.0
+            }
           },
           {
             "season_year": 2023,
@@ -16302,7 +16767,15 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 39878
+            "espn_player_id": 39878,
+            "stats": {
+              "IP": 73.7,
+              "K": 77,
+              "QS": 8,
+              "SV": 0,
+              "HD": 0,
+              "ERA": 3.91
+            }
           }
         ],
         "received": [
@@ -16320,7 +16793,15 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 33709
+            "espn_player_id": 33709,
+            "stats": {
+              "IP": 86.3,
+              "K": 100,
+              "QS": 6,
+              "SV": 0,
+              "HD": 0,
+              "ERA": 4.48
+            }
           },
           {
             "season_year": 2023,
@@ -16336,7 +16817,15 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 31174
+            "espn_player_id": 31174,
+            "stats": {
+              "IP": 52.3,
+              "K": 42,
+              "QS": 5,
+              "SV": 0,
+              "HD": 0,
+              "ERA": 2.58
+            }
           },
           {
             "season_year": 2023,
@@ -16352,7 +16841,14 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 33710
+            "espn_player_id": 33710,
+            "stats": {
+              "R": 38,
+              "HR": 8,
+              "RBI": 28,
+              "SB": 9,
+              "OBP": 0.29
+            }
           }
         ]
       }
@@ -16372,7 +16868,14 @@
         "round_number": null,
         "budget_amount": 0.0,
         "original_pick": "",
-        "espn_player_id": 39712
+        "espn_player_id": 39712,
+        "stats": {
+          "R": 0,
+          "HR": 0,
+          "RBI": 0,
+          "SB": 0,
+          "OBP": 0.0
+        }
       },
       {
         "season_year": 2023,
@@ -16388,7 +16891,15 @@
         "round_number": null,
         "budget_amount": 0.0,
         "original_pick": "",
-        "espn_player_id": 39878
+        "espn_player_id": 39878,
+        "stats": {
+          "IP": 73.7,
+          "K": 77,
+          "QS": 8,
+          "SV": 0,
+          "HD": 0,
+          "ERA": 3.91
+        }
       },
       {
         "season_year": 2023,
@@ -16404,7 +16915,15 @@
         "round_number": null,
         "budget_amount": 0.0,
         "original_pick": "",
-        "espn_player_id": 33709
+        "espn_player_id": 33709,
+        "stats": {
+          "IP": 86.3,
+          "K": 100,
+          "QS": 6,
+          "SV": 0,
+          "HD": 0,
+          "ERA": 4.48
+        }
       },
       {
         "season_year": 2023,
@@ -16420,7 +16939,15 @@
         "round_number": null,
         "budget_amount": 0.0,
         "original_pick": "",
-        "espn_player_id": 31174
+        "espn_player_id": 31174,
+        "stats": {
+          "IP": 52.3,
+          "K": 42,
+          "QS": 5,
+          "SV": 0,
+          "HD": 0,
+          "ERA": 2.58
+        }
       },
       {
         "season_year": 2023,
@@ -16436,7 +16963,14 @@
         "round_number": null,
         "budget_amount": 0.0,
         "original_pick": "",
-        "espn_player_id": 33710
+        "espn_player_id": 33710,
+        "stats": {
+          "R": 38,
+          "HR": 8,
+          "RBI": 28,
+          "SB": 9,
+          "OBP": 0.29
+        }
       }
     ]
   },
@@ -16470,7 +17004,15 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 32697
+            "espn_player_id": 32697,
+            "stats": {
+              "IP": 20.7,
+              "K": 22,
+              "QS": 1,
+              "SV": 0,
+              "HD": 0,
+              "ERA": 8.7
+            }
           }
         ],
         "received": [
@@ -16488,7 +17030,14 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 39907
+            "espn_player_id": 39907,
+            "stats": {
+              "R": 14,
+              "HR": 1,
+              "RBI": 5,
+              "SB": 4,
+              "OBP": 0.337
+            }
           }
         ]
       },
@@ -16510,7 +17059,14 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 39907
+            "espn_player_id": 39907,
+            "stats": {
+              "R": 14,
+              "HR": 1,
+              "RBI": 5,
+              "SB": 4,
+              "OBP": 0.337
+            }
           }
         ],
         "received": [
@@ -16528,7 +17084,15 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 32697
+            "espn_player_id": 32697,
+            "stats": {
+              "IP": 20.7,
+              "K": 22,
+              "QS": 1,
+              "SV": 0,
+              "HD": 0,
+              "ERA": 8.7
+            }
           }
         ]
       }
@@ -16548,7 +17112,14 @@
         "round_number": null,
         "budget_amount": 0.0,
         "original_pick": "",
-        "espn_player_id": 39907
+        "espn_player_id": 39907,
+        "stats": {
+          "R": 14,
+          "HR": 1,
+          "RBI": 5,
+          "SB": 4,
+          "OBP": 0.337
+        }
       },
       {
         "season_year": 2022,
@@ -16564,7 +17135,15 @@
         "round_number": null,
         "budget_amount": 0.0,
         "original_pick": "",
-        "espn_player_id": 32697
+        "espn_player_id": 32697,
+        "stats": {
+          "IP": 20.7,
+          "K": 22,
+          "QS": 1,
+          "SV": 0,
+          "HD": 0,
+          "ERA": 8.7
+        }
       }
     ]
   },
@@ -16614,7 +17193,14 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 32146
+            "espn_player_id": 32146,
+            "stats": {
+              "R": 53,
+              "HR": 22,
+              "RBI": 47,
+              "SB": 5,
+              "OBP": 0.336
+            }
           }
         ],
         "received": [
@@ -16632,7 +17218,15 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 29155
+            "espn_player_id": 29155,
+            "stats": {
+              "IP": 60.0,
+              "K": 70,
+              "QS": 6,
+              "SV": 0,
+              "HD": 0,
+              "ERA": 2.55
+            }
           },
           {
             "season_year": 2021,
@@ -16648,7 +17242,14 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 33351
+            "espn_player_id": 33351,
+            "stats": {
+              "R": 34,
+              "HR": 11,
+              "RBI": 27,
+              "SB": 0,
+              "OBP": 0.332
+            }
           }
         ]
       },
@@ -16670,7 +17271,15 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 29155
+            "espn_player_id": 29155,
+            "stats": {
+              "IP": 60.0,
+              "K": 70,
+              "QS": 6,
+              "SV": 0,
+              "HD": 0,
+              "ERA": 2.55
+            }
           },
           {
             "season_year": 2021,
@@ -16686,7 +17295,14 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 33351
+            "espn_player_id": 33351,
+            "stats": {
+              "R": 34,
+              "HR": 11,
+              "RBI": 27,
+              "SB": 0,
+              "OBP": 0.332
+            }
           }
         ],
         "received": [
@@ -16720,7 +17336,14 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 32146
+            "espn_player_id": 32146,
+            "stats": {
+              "R": 53,
+              "HR": 22,
+              "RBI": 47,
+              "SB": 5,
+              "OBP": 0.336
+            }
           }
         ]
       }
@@ -16756,7 +17379,14 @@
         "round_number": null,
         "budget_amount": 0.0,
         "original_pick": "",
-        "espn_player_id": 32146
+        "espn_player_id": 32146,
+        "stats": {
+          "R": 53,
+          "HR": 22,
+          "RBI": 47,
+          "SB": 5,
+          "OBP": 0.336
+        }
       },
       {
         "season_year": 2021,
@@ -16772,7 +17402,15 @@
         "round_number": null,
         "budget_amount": 0.0,
         "original_pick": "",
-        "espn_player_id": 29155
+        "espn_player_id": 29155,
+        "stats": {
+          "IP": 60.0,
+          "K": 70,
+          "QS": 6,
+          "SV": 0,
+          "HD": 0,
+          "ERA": 2.55
+        }
       },
       {
         "season_year": 2021,
@@ -16788,7 +17426,14 @@
         "round_number": null,
         "budget_amount": 0.0,
         "original_pick": "",
-        "espn_player_id": 33351
+        "espn_player_id": 33351,
+        "stats": {
+          "R": 34,
+          "HR": 11,
+          "RBI": 27,
+          "SB": 0,
+          "OBP": 0.332
+        }
       }
     ]
   },
@@ -17318,7 +17963,14 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 32574
+            "espn_player_id": 32574,
+            "stats": {
+              "R": 11,
+              "HR": 2,
+              "RBI": 12,
+              "SB": 3,
+              "OBP": 0.337
+            }
           }
         ],
         "received": [
@@ -17376,7 +18028,14 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 32574
+            "espn_player_id": 32574,
+            "stats": {
+              "R": 11,
+              "HR": 2,
+              "RBI": 12,
+              "SB": 3,
+              "OBP": 0.337
+            }
           }
         ]
       }
@@ -17412,7 +18071,14 @@
         "round_number": null,
         "budget_amount": 0.0,
         "original_pick": "",
-        "espn_player_id": 32574
+        "espn_player_id": 32574,
+        "stats": {
+          "R": 11,
+          "HR": 2,
+          "RBI": 12,
+          "SB": 3,
+          "OBP": 0.337
+        }
       }
     ]
   },
@@ -17464,7 +18130,14 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 6478
+            "espn_player_id": 6478,
+            "stats": {
+              "R": 23,
+              "HR": 2,
+              "RBI": 19,
+              "SB": 0,
+              "OBP": 0.319
+            }
           }
         ]
       },
@@ -17486,7 +18159,14 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 6478
+            "espn_player_id": 6478,
+            "stats": {
+              "R": 23,
+              "HR": 2,
+              "RBI": 19,
+              "SB": 0,
+              "OBP": 0.319
+            }
           }
         ],
         "received": [
@@ -17524,7 +18204,14 @@
         "round_number": null,
         "budget_amount": 0.0,
         "original_pick": "",
-        "espn_player_id": 6478
+        "espn_player_id": 6478,
+        "stats": {
+          "R": 23,
+          "HR": 2,
+          "RBI": 19,
+          "SB": 0,
+          "OBP": 0.319
+        }
       },
       {
         "season_year": 2019,
@@ -17574,7 +18261,15 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 31267
+            "espn_player_id": 31267,
+            "stats": {
+              "IP": 7.0,
+              "K": 10,
+              "QS": 1,
+              "SV": 0,
+              "HD": 0,
+              "ERA": 2.57
+            }
           }
         ],
         "received": [
@@ -17632,7 +18327,15 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 31267
+            "espn_player_id": 31267,
+            "stats": {
+              "IP": 7.0,
+              "K": 10,
+              "QS": 1,
+              "SV": 0,
+              "HD": 0,
+              "ERA": 2.57
+            }
           }
         ]
       }
@@ -17652,7 +18355,15 @@
         "round_number": null,
         "budget_amount": 0.0,
         "original_pick": "",
-        "espn_player_id": 31267
+        "espn_player_id": 31267,
+        "stats": {
+          "IP": 7.0,
+          "K": 10,
+          "QS": 1,
+          "SV": 0,
+          "HD": 0,
+          "ERA": 2.57
+        }
       },
       {
         "season_year": 2019,
@@ -17752,7 +18463,15 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 32796
+            "espn_player_id": 32796,
+            "stats": {
+              "IP": 41.0,
+              "K": 55,
+              "QS": 6,
+              "SV": 0,
+              "HD": 0,
+              "ERA": 1.98
+            }
           }
         ]
       },
@@ -17790,7 +18509,15 @@
             "round_number": null,
             "budget_amount": 0.0,
             "original_pick": "",
-            "espn_player_id": 32796
+            "espn_player_id": 32796,
+            "stats": {
+              "IP": 41.0,
+              "K": 55,
+              "QS": 6,
+              "SV": 0,
+              "HD": 0,
+              "ERA": 1.98
+            }
           }
         ],
         "received": [
@@ -17892,7 +18619,15 @@
         "round_number": null,
         "budget_amount": 0.0,
         "original_pick": "",
-        "espn_player_id": 32796
+        "espn_player_id": 32796,
+        "stats": {
+          "IP": 41.0,
+          "K": 55,
+          "QS": 6,
+          "SV": 0,
+          "HD": 0,
+          "ERA": 1.98
+        }
       }
     ]
   }
